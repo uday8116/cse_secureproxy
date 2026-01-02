@@ -1,0 +1,981 @@
+2025-12-19 20:26:59,038 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 0
+2025-12-19 20:27:00,248 - INFO - 127.0.0.1 - "GET http://example.com HTTP/1.1" 200 -
+2025-12-19 20:27:00,251 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 1
+2025-12-19 20:27:00,253 - INFO - 127.0.0.1 - code 403, message Access to example.org is BLOCKED by policy.
+2025-12-19 20:27:00,253 - INFO - 127.0.0.1 - "GET http://example.org HTTP/1.1" 403 -
+2025-12-19 20:27:00,254 - WARNING - Auto-blacklisting bad-domain.test due to high error rate (50)
+2025-12-19 20:27:00,254 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 2
+2025-12-19 20:29:59,419 - INFO - Admin GUI started on port 5000
+2025-12-19 20:29:59,420 - INFO - Starting Proxy Server on 0.0.0.0:8080
+2025-12-19 20:29:59,426 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 2
+2025-12-19 20:32:23,569 - INFO - Admin GUI started on port 5000
+2025-12-19 20:32:23,569 - INFO - Starting Proxy Server on 0.0.0.0:8080
+2025-12-19 20:32:23,576 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 2
+2025-12-19 20:44:04,552 - INFO - Admin GUI started on port 5000
+2025-12-19 20:44:04,552 - INFO - Starting Proxy Server on 0.0.0.0:8080
+2025-12-19 20:44:04,560 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 2
+2025-12-19 21:08:31,443 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 0
+2025-12-19 21:08:32,635 - INFO - 127.0.0.1 - "GET http://example.com HTTP/1.1" 200 -
+2025-12-19 21:08:32,640 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 1
+2025-12-19 21:08:32,643 - INFO - 127.0.0.1 - code 403, message Access to example.org is BLOCKED by policy.
+2025-12-19 21:08:32,644 - INFO - 127.0.0.1 - "GET http://example.org HTTP/1.1" 403 -
+2025-12-19 21:08:32,645 - WARNING - Auto-blacklisting bad-domain.test due to high error rate (50)
+2025-12-19 21:08:32,646 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 2
+2025-12-19 21:09:23,743 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 0
+2025-12-19 21:09:24,874 - INFO - 127.0.0.1 - "GET http://example.com HTTP/1.1" 200 -
+2025-12-19 21:09:24,876 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 1
+2025-12-19 21:09:24,909 - INFO - 127.0.0.1 - code 403, message Access to example.org is BLOCKED by policy.
+2025-12-19 21:09:24,909 - INFO - 127.0.0.1 - "GET http://example.org HTTP/1.1" 403 -
+2025-12-19 21:09:24,910 - WARNING - Auto-blacklisting bad-domain.test due to high error rate (50)
+2025-12-19 21:09:24,910 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 2
+2025-12-19 21:16:00,387 - INFO - Admin GUI started on port 5000
+2025-12-19 21:16:00,388 - INFO - Starting Proxy Server on 0.0.0.0:8080
+2025-12-19 21:16:00,394 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 2
+2025-12-19 21:18:38,747 - INFO - 127.0.0.1 - "CONNECT firefox.settings.services.mozilla.com:443 HTTP/1.1" 200 -
+2025-12-19 21:18:59,758 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 0
+2025-12-19 21:19:00,926 - INFO - 127.0.0.1 - "GET http://example.com HTTP/1.1" 200 -
+2025-12-19 21:19:00,928 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 1
+2025-12-19 21:19:00,931 - INFO - 127.0.0.1 - code 403, message Access to example.org is BLOCKED by policy.
+2025-12-19 21:19:00,931 - INFO - 127.0.0.1 - "GET http://example.org HTTP/1.1" 403 -
+2025-12-19 21:19:00,932 - WARNING - Auto-blacklisting bad-domain.test due to high error rate (4)
+2025-12-19 21:19:00,932 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 2
+2025-12-19 21:22:13,643 - INFO - Admin GUI started on port 5000
+2025-12-19 21:22:13,643 - INFO - Starting Proxy Server on 0.0.0.0:8080
+2025-12-19 21:22:13,649 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 2
+2025-12-19 21:22:41,539 - INFO - 127.0.0.1 - "CONNECT prod-images.merino.prod.webservices.mozgcp.net:443 HTTP/1.1" 200 -
+2025-12-19 21:22:41,549 - INFO - 127.0.0.1 - "CONNECT prod-images.merino.prod.webservices.mozgcp.net:443 HTTP/1.1" 200 -
+2025-12-19 21:22:41,593 - INFO - 127.0.0.1 - "CONNECT img-getpocket.cdn.mozilla.net:443 HTTP/1.1" 200 -
+2025-12-19 21:22:41,593 - INFO - 127.0.0.1 - "CONNECT img-getpocket.cdn.mozilla.net:443 HTTP/1.1" 200 -
+2025-12-19 21:22:41,593 - INFO - 127.0.0.1 - "CONNECT img-getpocket.cdn.mozilla.net:443 HTTP/1.1" 200 -
+2025-12-19 21:22:41,593 - INFO - 127.0.0.1 - "CONNECT img-getpocket.cdn.mozilla.net:443 HTTP/1.1" 200 -
+2025-12-19 21:22:41,597 - INFO - 127.0.0.1 - "CONNECT img-getpocket.cdn.mozilla.net:443 HTTP/1.1" 200 -
+2025-12-19 21:22:41,602 - INFO - 127.0.0.1 - "CONNECT img-getpocket.cdn.mozilla.net:443 HTTP/1.1" 200 -
+2025-12-19 21:22:41,945 - INFO - 127.0.0.1 - "CONNECT incoming.telemetry.mozilla.org:443 HTTP/1.1" 200 -
+2025-12-19 21:24:22,977 - INFO - 127.0.0.1 - "CONNECT safebrowsing.googleapis.com:443 HTTP/1.1" 200 -
+2025-12-19 21:24:23,977 - INFO - 127.0.0.1 - "CONNECT firefox-settings-attachments.cdn.mozilla.net:443 HTTP/1.1" 200 -
+2026-01-01 17:20:58,862 - INFO - Admin GUI started on port 5000
+2026-01-01 17:20:58,862 - INFO - Starting Proxy Server on 0.0.0.0:8080
+2026-01-01 17:20:58,870 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 2
+2026-01-01 17:24:38,422 - INFO - 127.0.0.1 - "GET http://detectportal.firefox.com/canonical.html HTTP/1.1" 200 -
+2026-01-01 17:24:38,460 - INFO - 127.0.0.1 - "CONNECT merino.services.mozilla.com:443 HTTP/1.1" 200 -
+2026-01-01 17:24:38,464 - INFO - 127.0.0.1 - "CONNECT ads.mozilla.org:443 HTTP/1.1" 200 -
+2026-01-01 17:24:38,465 - INFO - 127.0.0.1 - "CONNECT firefox.settings.services.mozilla.com:443 HTTP/1.1" 200 -
+2026-01-01 17:24:38,465 - INFO - 127.0.0.1 - "CONNECT prod.ohttp-gateway.prod.webservices.mozgcp.net:443 HTTP/1.1" 200 -
+2026-01-01 17:24:38,577 - INFO - 127.0.0.1 - "CONNECT content-signature-2.cdn.mozilla.net:443 HTTP/1.1" 200 -
+2026-01-01 17:24:38,577 - INFO - 127.0.0.1 - "CONNECT content-signature-2.cdn.mozilla.net:443 HTTP/1.1" 200 -
+2026-01-01 17:24:38,580 - INFO - 127.0.0.1 - "CONNECT content-signature-2.cdn.mozilla.net:443 HTTP/1.1" 200 -
+2026-01-01 17:24:38,724 - INFO - 127.0.0.1 - "CONNECT prod-images.merino.prod.webservices.mozgcp.net:443 HTTP/1.1" 200 -
+2026-01-01 17:24:38,732 - INFO - 127.0.0.1 - "CONNECT safebrowsing.googleapis.com:443 HTTP/1.1" 200 -
+2026-01-01 17:24:38,733 - INFO - 127.0.0.1 - "CONNECT push.services.mozilla.com:443 HTTP/1.1" 200 -
+2026-01-01 17:24:38,743 - INFO - 127.0.0.1 - "CONNECT prod-images.merino.prod.webservices.mozgcp.net:443 HTTP/1.1" 200 -
+2026-01-01 17:24:38,744 - INFO - 127.0.0.1 - "CONNECT prod-images.merino.prod.webservices.mozgcp.net:443 HTTP/1.1" 200 -
+2026-01-01 17:24:38,744 - INFO - 127.0.0.1 - "CONNECT prod-images.merino.prod.webservices.mozgcp.net:443 HTTP/1.1" 200 -
+2026-01-01 17:24:38,758 - INFO - 127.0.0.1 - "CONNECT img-getpocket.cdn.mozilla.net:443 HTTP/1.1" 200 -
+2026-01-01 17:24:38,758 - INFO - 127.0.0.1 - "CONNECT img-getpocket.cdn.mozilla.net:443 HTTP/1.1" 200 -
+2026-01-01 17:24:38,759 - INFO - 127.0.0.1 - "CONNECT mozilla-ohttp.fastly-edge.com:443 HTTP/1.1" 200 -
+2026-01-01 17:24:38,760 - INFO - 127.0.0.1 - "CONNECT img-getpocket.cdn.mozilla.net:443 HTTP/1.1" 200 -
+2026-01-01 17:24:38,760 - INFO - 127.0.0.1 - "CONNECT img-getpocket.cdn.mozilla.net:443 HTTP/1.1" 200 -
+2026-01-01 17:24:38,768 - INFO - 127.0.0.1 - "CONNECT img-getpocket.cdn.mozilla.net:443 HTTP/1.1" 200 -
+2026-01-01 17:24:38,778 - INFO - 127.0.0.1 - "CONNECT img-getpocket.cdn.mozilla.net:443 HTTP/1.1" 200 -
+2026-01-01 17:24:38,783 - INFO - 127.0.0.1 - "CONNECT push.services.mozilla.com:443 HTTP/1.1" 200 -
+2026-01-01 17:24:38,944 - INFO - 127.0.0.1 - "CONNECT aus5.mozilla.org:443 HTTP/1.1" 200 -
+2026-01-01 17:24:38,970 - INFO - 127.0.0.1 - "CONNECT firefox.settings.services.mozilla.com:443 HTTP/1.1" 200 -
+2026-01-01 17:24:39,100 - INFO - 127.0.0.1 - "GET http://detectportal.firefox.com/success.txt?ipv4 HTTP/1.1" 200 -
+2026-01-01 17:24:39,125 - INFO - 127.0.0.1 - "GET http://detectportal.firefox.com/success.txt?ipv6 HTTP/1.1" 200 -
+2026-01-01 17:24:39,158 - INFO - 127.0.0.1 - "CONNECT incoming.telemetry.mozilla.org:443 HTTP/1.1" 200 -
+2026-01-01 17:24:39,730 - INFO - 127.0.0.1 - "CONNECT prod-images.merino.prod.webservices.mozgcp.net:443 HTTP/1.1" 200 -
+2026-01-01 17:24:39,736 - INFO - 127.0.0.1 - "CONNECT prod-images.merino.prod.webservices.mozgcp.net:443 HTTP/1.1" 200 -
+2026-01-01 17:24:41,679 - INFO - 127.0.0.1 - "CONNECT mozilla-ohttp.fastly-edge.com:443 HTTP/1.1" 200 -
+2026-01-01 17:24:43,844 - INFO - 127.0.0.1 - "CONNECT push.services.mozilla.com:443 HTTP/1.1" 200 -
+2026-01-01 17:24:45,114 - INFO - 127.0.0.1 - "CONNECT firefox-settings-attachments.cdn.mozilla.net:443 HTTP/1.1" 200 -
+2026-01-01 17:24:45,114 - INFO - 127.0.0.1 - "CONNECT firefox-settings-attachments.cdn.mozilla.net:443 HTTP/1.1" 200 -
+2026-01-01 17:24:45,114 - INFO - 127.0.0.1 - "CONNECT firefox-settings-attachments.cdn.mozilla.net:443 HTTP/1.1" 200 -
+2026-01-01 17:24:45,114 - INFO - 127.0.0.1 - "CONNECT firefox-settings-attachments.cdn.mozilla.net:443 HTTP/1.1" 200 -
+2026-01-01 17:24:45,114 - INFO - 127.0.0.1 - "CONNECT firefox-settings-attachments.cdn.mozilla.net:443 HTTP/1.1" 200 -
+2026-01-01 17:24:45,114 - INFO - 127.0.0.1 - "CONNECT firefox-settings-attachments.cdn.mozilla.net:443 HTTP/1.1" 200 -
+2026-01-01 17:24:47,720 - INFO - 127.0.0.1 - "CONNECT playstake.club:443 HTTP/1.1" 200 -
+2026-01-01 17:24:47,791 - INFO - 127.0.0.1 - "CONNECT playstake.club:443 HTTP/1.1" 200 -
+2026-01-01 17:24:47,791 - INFO - 127.0.0.1 - "CONNECT playstake.club:443 HTTP/1.1" 200 -
+2026-01-01 17:24:47,917 - INFO - 127.0.0.1 - "CONNECT p.typekit.net:443 HTTP/1.1" 200 -
+2026-01-01 17:24:48,121 - INFO - 127.0.0.1 - "CONNECT d1azc1qln24ryf.cloudfront.net:443 HTTP/1.1" 200 -
+2026-01-01 17:24:48,128 - INFO - 127.0.0.1 - "CONNECT d1azc1qln24ryf.cloudfront.net:443 HTTP/1.1" 200 -
+2026-01-01 17:24:48,686 - INFO - 127.0.0.1 - "CONNECT use.typekit.net:443 HTTP/1.1" 200 -
+2026-01-01 17:24:48,702 - INFO - 127.0.0.1 - "CONNECT use.typekit.net:443 HTTP/1.1" 200 -
+2026-01-01 17:24:48,760 - INFO - 127.0.0.1 - "CONNECT stake.com:443 HTTP/1.1" 200 -
+2026-01-01 17:24:48,767 - INFO - 127.0.0.1 - "CONNECT stake.games:443 HTTP/1.1" 200 -
+2026-01-01 17:24:48,772 - INFO - 127.0.0.1 - "CONNECT stake.ac:443 HTTP/1.1" 200 -
+2026-01-01 17:24:48,772 - INFO - 127.0.0.1 - "CONNECT stake.pet:443 HTTP/1.1" 200 -
+2026-01-01 17:24:48,772 - INFO - 127.0.0.1 - "CONNECT stake.bet:443 HTTP/1.1" 200 -
+2026-01-01 17:24:48,776 - INFO - 127.0.0.1 - "CONNECT stake1001.com:443 HTTP/1.1" 200 -
+2026-01-01 17:24:48,776 - INFO - 127.0.0.1 - "CONNECT stake1002.com:443 HTTP/1.1" 200 -
+2026-01-01 17:24:48,788 - INFO - 127.0.0.1 - "CONNECT stake1003.com:443 HTTP/1.1" 200 -
+2026-01-01 17:24:48,798 - INFO - 127.0.0.1 - "CONNECT stake.games:443 HTTP/1.1" 200 -
+2026-01-01 17:24:48,798 - INFO - 127.0.0.1 - "CONNECT stake.jp:443 HTTP/1.1" 200 -
+2026-01-01 17:24:48,798 - INFO - 127.0.0.1 - "CONNECT stake.mba:443 HTTP/1.1" 200 -
+2026-01-01 17:24:48,799 - INFO - 127.0.0.1 - "CONNECT stake1022.com:443 HTTP/1.1" 200 -
+2026-01-01 17:24:48,803 - INFO - 127.0.0.1 - "CONNECT stake.com:443 HTTP/1.1" 200 -
+2026-01-01 17:24:48,809 - INFO - 127.0.0.1 - "CONNECT stake.bet:443 HTTP/1.1" 200 -
+2026-01-01 17:24:48,813 - INFO - 127.0.0.1 - "CONNECT stake1017.com:443 HTTP/1.1" 200 -
+2026-01-01 17:24:48,820 - INFO - 127.0.0.1 - "CONNECT stake.bz:443 HTTP/1.1" 200 -
+2026-01-01 17:24:48,822 - INFO - 127.0.0.1 - "CONNECT staketr.com:443 HTTP/1.1" 200 -
+2026-01-01 17:24:48,834 - INFO - 127.0.0.1 - "CONNECT stake.ceo:443 HTTP/1.1" 200 -
+2026-01-01 17:24:48,841 - INFO - 127.0.0.1 - "CONNECT stake.krd:443 HTTP/1.1" 200 -
+2026-01-01 17:24:48,846 - INFO - 127.0.0.1 - "CONNECT stake1039.com:443 HTTP/1.1" 200 -
+2026-01-01 17:25:07,274 - INFO - 127.0.0.1 - "CONNECT normandy.cdn.mozilla.net:443 HTTP/1.1" 200 -
+2026-01-01 17:25:07,274 - INFO - 127.0.0.1 - "CONNECT services.addons.mozilla.org:443 HTTP/1.1" 200 -
+2026-01-01 17:25:07,279 - INFO - 127.0.0.1 - "CONNECT location.services.mozilla.com:443 HTTP/1.1" 200 -
+2026-01-01 17:25:07,335 - INFO - 127.0.0.1 - "CONNECT classify-client.services.mozilla.com:443 HTTP/1.1" 200 -
+2026-01-01 17:25:07,340 - INFO - 127.0.0.1 - "CONNECT versioncheck-bg.addons.mozilla.org:443 HTTP/1.1" 200 -
+2026-01-01 17:25:21,134 - INFO - 127.0.0.1 - "CONNECT stake.bz:443 HTTP/1.1" 200 -
+2026-01-01 17:25:21,575 - INFO - 127.0.0.1 - "CONNECT use.typekit.net:443 HTTP/1.1" 200 -
+2026-01-01 17:25:21,655 - INFO - 127.0.0.1 - "CONNECT p.typekit.net:443 HTTP/1.1" 200 -
+2026-01-01 17:25:21,657 - INFO - 127.0.0.1 - "CONNECT web.kick.com:443 HTTP/1.1" 200 -
+2026-01-01 17:25:21,861 - INFO - 127.0.0.1 - "CONNECT static.cloudflareinsights.com:443 HTTP/1.1" 200 -
+2026-01-01 17:25:23,444 - INFO - 127.0.0.1 - "CONNECT firefox-settings-attachments.cdn.mozilla.net:443 HTTP/1.1" 200 -
+2026-01-01 17:25:25,774 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 200 -
+2026-01-01 17:25:25,912 - INFO - 127.0.0.1 - "CONNECT encrypted-tbn0.gstatic.com:443 HTTP/1.1" 200 -
+2026-01-01 17:25:25,913 - INFO - 127.0.0.1 - "CONNECT encrypted-tbn0.gstatic.com:443 HTTP/1.1" 200 -
+2026-01-01 17:25:28,118 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 200 -
+2026-01-01 17:25:28,478 - INFO - 127.0.0.1 - "CONNECT www.googleadservices.com:443 HTTP/1.1" 200 -
+2026-01-01 17:25:28,590 - INFO - 127.0.0.1 - "CONNECT csp.withgoogle.com:443 HTTP/1.1" 200 -
+2026-01-01 17:25:28,610 - INFO - 127.0.0.1 - "CONNECT ogads-pa.clients6.google.com:443 HTTP/1.1" 200 -
+2026-01-01 17:25:28,714 - INFO - 127.0.0.1 - "CONNECT ogads-pa.clients6.google.com:443 HTTP/1.1" 200 -
+2026-01-01 17:25:29,612 - INFO - 127.0.0.1 - "CONNECT play.google.com:443 HTTP/1.1" 200 -
+2026-01-01 17:25:29,759 - INFO - 127.0.0.1 - "CONNECT play.google.com:443 HTTP/1.1" 200 -
+2026-01-01 17:25:30,497 - INFO - 127.0.0.1 - "CONNECT www.youtube.com:443 HTTP/1.1" 200 -
+2026-01-01 17:25:30,497 - INFO - 127.0.0.1 - "CONNECT www.youtube.com:443 HTTP/1.1" 200 -
+2026-01-01 17:25:30,820 - INFO - 127.0.0.1 - "CONNECT fonts.googleapis.com:443 HTTP/1.1" 200 -
+2026-01-01 17:25:30,829 - INFO - 127.0.0.1 - "CONNECT i.ytimg.com:443 HTTP/1.1" 200 -
+2026-01-01 17:25:31,531 - INFO - 127.0.0.1 - "CONNECT googleads.g.doubleclick.net:443 HTTP/1.1" 200 -
+2026-01-01 17:25:31,612 - INFO - 127.0.0.1 - "CONNECT fonts.gstatic.com:443 HTTP/1.1" 200 -
+2026-01-01 17:25:31,613 - INFO - 127.0.0.1 - "CONNECT fonts.gstatic.com:443 HTTP/1.1" 200 -
+2026-01-01 17:25:31,620 - INFO - 127.0.0.1 - "CONNECT www.gstatic.com:443 HTTP/1.1" 200 -
+2026-01-01 17:25:32,140 - INFO - 127.0.0.1 - "CONNECT googleads.g.doubleclick.net:443 HTTP/1.1" 200 -
+2026-01-01 17:25:32,167 - INFO - 127.0.0.1 - "CONNECT fonts.gstatic.com:443 HTTP/1.1" 200 -
+2026-01-01 17:25:32,413 - INFO - 127.0.0.1 - "CONNECT www.google.co.in:443 HTTP/1.1" 200 -
+2026-01-01 17:25:32,558 - INFO - 127.0.0.1 - "CONNECT youtube.com:443 HTTP/1.1" 200 -
+2026-01-01 17:25:32,818 - INFO - 127.0.0.1 - "CONNECT static.doubleclick.net:443 HTTP/1.1" 200 -
+2026-01-01 17:25:33,217 - INFO - 127.0.0.1 - "CONNECT accounts.google.com:443 HTTP/1.1" 200 -
+2026-01-01 17:25:38,361 - INFO - 127.0.0.1 - "GET http://detectportal.firefox.com/canonical.html HTTP/1.1" 200 -
+2026-01-01 17:25:38,395 - INFO - 127.0.0.1 - "GET http://detectportal.firefox.com/success.txt?ipv4 HTTP/1.1" 200 -
+2026-01-01 17:25:38,395 - INFO - 127.0.0.1 - "GET http://detectportal.firefox.com/success.txt?ipv6 HTTP/1.1" 200 -
+2026-01-01 17:29:29,731 - INFO - Admin GUI started on port 5000
+2026-01-01 17:29:29,731 - INFO - Starting Proxy Server on 0.0.0.0:8080
+2026-01-01 17:29:29,736 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 2
+2026-01-01 17:29:39,533 - INFO - 127.0.0.1 - "CONNECT ads.mozilla.org:443 HTTP/1.1" 200 -
+2026-01-01 17:30:03,006 - INFO - 127.0.0.1 - "CONNECT incoming.telemetry.mozilla.org:443 HTTP/1.1" 200 -
+2026-01-01 17:30:03,113 - INFO - 127.0.0.1 - "CONNECT aus5.mozilla.org:443 HTTP/1.1" 200 -
+2026-01-01 17:30:04,541 - INFO - 127.0.0.1 - "CONNECT mozilla-ohttp.fastly-edge.com:443 HTTP/1.1" 200 -
+2026-01-01 17:31:15,097 - INFO - 127.0.0.1 - "CONNECT push.services.mozilla.com:443 HTTP/1.1" 200 -
+2026-01-01 17:31:15,502 - INFO - 127.0.0.1 - "CONNECT push.services.mozilla.com:443 HTTP/1.1" 200 -
+2026-01-01 17:31:33,158 - INFO - 127.0.0.1 - "CONNECT content-signature-2.cdn.mozilla.net:443 HTTP/1.1" 200 -
+2026-01-01 17:31:33,199 - INFO - 127.0.0.1 - "CONNECT incoming.telemetry.mozilla.org:443 HTTP/1.1" 200 -
+2026-01-01 17:32:41,199 - INFO - 127.0.0.1 - code 400, message Bad request version ("§»²'\x15\x03\x03\x00\x1a\x00\x00\x00\x00\x00\x00\x00\x08¡\x00\x8eÊ\x0fâý1")
+2026-01-01 17:32:41,200 - INFO - 127.0.0.1 - " )       Üõ:µHÒ¢*öÄ5£áIð"âíöbp*!Á²¬= )       ql²G	å÷Ö@M2æõÛÄÞ¼ßiÆá·òç§»²'        ¡ Êâý1" 400 -
+2026-01-01 17:34:35,871 - INFO - 127.0.0.1 - "CONNECT prod-images.merino.prod.webservices.mozgcp.net:443 HTTP/1.1" 200 -
+2026-01-01 17:34:35,885 - INFO - 127.0.0.1 - "CONNECT img-getpocket.cdn.mozilla.net:443 HTTP/1.1" 200 -
+2026-01-01 17:34:38,873 - INFO - 127.0.0.1 - "GET http://example.com/ HTTP/1.1" 200 -
+2026-01-01 17:34:43,678 - INFO - 127.0.0.1 - "GET http://example.com/ HTTP/1.1" 200 -
+2026-01-01 17:36:36,448 - INFO - 127.0.0.1 - "CONNECT push.services.mozilla.com:443 HTTP/1.1" 200 -
+2026-01-01 17:36:37,769 - INFO - 127.0.0.1 - "CONNECT push.services.mozilla.com:443 HTTP/1.1" 200 -
+2026-01-01 17:36:42,076 - INFO - 127.0.0.1 - "CONNECT incoming.telemetry.mozilla.org:443 HTTP/1.1" 200 -
+2026-01-01 17:36:43,732 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 200 -
+2026-01-01 17:36:47,087 - INFO - 127.0.0.1 - "CONNECT mozilla-ohttp.fastly-edge.com:443 HTTP/1.1" 200 -
+2026-01-01 17:37:03,626 - INFO - 127.0.0.1 - "GET http://httpbin.org/ HTTP/1.1" 200 -
+2026-01-01 17:37:03,678 - INFO - 127.0.0.1 - "CONNECT fonts.googleapis.com:443 HTTP/1.1" 200 -
+2026-01-01 17:37:04,108 - INFO - 127.0.0.1 - "GET http://httpbin.org/flasgger_static/swagger-ui-standalone-preset.js HTTP/1.1" 200 -
+2026-01-01 17:37:04,284 - INFO - 127.0.0.1 - "GET http://httpbin.org/flasgger_static/swagger-ui-bundle.js HTTP/1.1" 200 -
+2026-01-01 17:37:04,330 - INFO - 127.0.0.1 - "GET http://httpbin.org/flasgger_static/swagger-ui.css HTTP/1.1" 200 -
+2026-01-01 17:37:04,707 - INFO - 127.0.0.1 - "GET http://httpbin.org/flasgger_static/lib/jquery.min.js HTTP/1.1" 200 -
+2026-01-01 17:37:05,021 - INFO - 127.0.0.1 - "CONNECT fonts.gstatic.com:443 HTTP/1.1" 200 -
+2026-01-01 17:37:06,184 - INFO - 127.0.0.1 - "GET http://httpbin.org/static/favicon.ico HTTP/1.1" 200 -
+2026-01-01 17:37:06,382 - INFO - 127.0.0.1 - "GET http://httpbin.org/spec.json HTTP/1.1" 200 -
+2026-01-01 17:38:40,495 - INFO - 127.0.0.1 - "GET http://httpbin.org/ HTTP/1.1" 200 -
+2026-01-01 17:38:41,723 - INFO - 127.0.0.1 - "GET http://httpbin.org/spec.json HTTP/1.1" 200 -
+2026-01-01 17:39:02,837 - INFO - 127.0.0.1 - "GET http://httpbin.org/ HTTP/1.1" 200 -
+2026-01-01 17:39:03,786 - INFO - 127.0.0.1 - "GET http://httpbin.org/spec.json HTTP/1.1" 200 -
+2026-01-01 17:39:40,070 - INFO - 127.0.0.1 - "GET http://httpbin.org/ HTTP/1.1" 200 -
+2026-01-01 17:39:41,525 - INFO - 127.0.0.1 - "GET http://httpbin.org/spec.json HTTP/1.1" 200 -
+2026-01-01 17:42:43,238 - INFO - Admin GUI started on port 5000
+2026-01-01 17:42:43,238 - INFO - Starting Proxy Server on 0.0.0.0:8080
+2026-01-01 17:42:43,244 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 3
+2026-01-01 17:42:55,302 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 3
+2026-01-01 17:42:55,328 - INFO - 127.0.0.1 - "CONNECT mozilla-ohttp.fastly-edge.com:443 HTTP/1.1" 200 -
+2026-01-01 17:42:55,681 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 3
+2026-01-01 17:42:55,704 - INFO - 127.0.0.1 - "CONNECT incoming.telemetry.mozilla.org:443 HTTP/1.1" 200 -
+2026-01-01 17:43:00,979 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 3
+2026-01-01 17:43:01,006 - INFO - 127.0.0.1 - "CONNECT img-getpocket.cdn.mozilla.net:443 HTTP/1.1" 200 -
+2026-01-01 17:43:09,703 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 3
+2026-01-01 17:43:09,721 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 200 -
+2026-01-01 17:43:10,968 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 3
+2026-01-01 17:43:10,968 - INFO - 127.0.0.1 - code 403, message Access to httpbin.org is BLOCKED by policy.
+2026-01-01 17:43:10,968 - INFO - 127.0.0.1 - "GET http://httpbin.org/ HTTP/1.1" 403 -
+2026-01-01 17:43:10,995 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 3
+2026-01-01 17:43:10,995 - INFO - 127.0.0.1 - code 403, message Access to httpbin.org is BLOCKED by policy.
+2026-01-01 17:43:10,995 - INFO - 127.0.0.1 - "GET http://httpbin.org/favicon.ico HTTP/1.1" 403 -
+2026-01-01 17:43:32,322 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 3
+2026-01-01 17:43:32,339 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 200 -
+2026-01-01 17:43:32,548 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 3
+2026-01-01 17:43:32,555 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 3
+2026-01-01 17:43:32,556 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 3
+2026-01-01 17:43:32,556 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 3
+2026-01-01 17:43:32,556 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 3
+2026-01-01 17:43:32,556 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 3
+2026-01-01 17:43:32,569 - INFO - 127.0.0.1 - "CONNECT csp.withgoogle.com:443 HTTP/1.1" 200 -
+2026-01-01 17:43:32,575 - INFO - 127.0.0.1 - "CONNECT www.gstatic.com:443 HTTP/1.1" 200 -
+2026-01-01 17:43:32,575 - INFO - 127.0.0.1 - "CONNECT www.gstatic.com:443 HTTP/1.1" 200 -
+2026-01-01 17:43:32,575 - INFO - 127.0.0.1 - "CONNECT fonts.gstatic.com:443 HTTP/1.1" 200 -
+2026-01-01 17:43:32,577 - INFO - 127.0.0.1 - "CONNECT www.gstatic.com:443 HTTP/1.1" 200 -
+2026-01-01 17:43:32,577 - INFO - 127.0.0.1 - "CONNECT www.gstatic.com:443 HTTP/1.1" 200 -
+2026-01-01 17:43:32,606 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 3
+2026-01-01 17:43:33,607 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 3
+2026-01-01 17:43:33,633 - INFO - 127.0.0.1 - "CONNECT ogads-pa.clients6.google.com:443 HTTP/1.1" 200 -
+2026-01-01 17:43:33,634 - INFO - 127.0.0.1 - "CONNECT play.google.com:443 HTTP/1.1" 200 -
+2026-01-01 17:44:43,289 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 4
+2026-01-01 17:44:43,314 - INFO - 127.0.0.1 - "CONNECT ads.mozilla.org:443 HTTP/1.1" 200 -
+2026-01-01 17:47:17,790 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 4
+2026-01-01 17:47:18,873 - INFO - 127.0.0.1 - "CONNECT push.services.mozilla.com:443 HTTP/1.1" 200 -
+2026-01-01 17:47:18,914 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 4
+2026-01-01 17:47:18,930 - INFO - 127.0.0.1 - "CONNECT push.services.mozilla.com:443 HTTP/1.1" 200 -
+2026-01-01 17:48:42,586 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 4
+2026-01-01 17:48:42,609 - INFO - 127.0.0.1 - "CONNECT img-getpocket.cdn.mozilla.net:443 HTTP/1.1" 200 -
+2026-01-01 17:48:43,552 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 4
+2026-01-01 17:48:43,552 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 17:48:43,552 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 17:48:43,705 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 4
+2026-01-01 17:48:43,705 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 17:48:43,705 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 17:48:44,959 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 4
+2026-01-01 17:48:44,979 - INFO - 127.0.0.1 - "CONNECT incoming.telemetry.mozilla.org:443 HTTP/1.1" 200 -
+2026-01-01 17:48:44,983 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 4
+2026-01-01 17:48:44,995 - INFO - 127.0.0.1 - "CONNECT csp.withgoogle.com:443 HTTP/1.1" 200 -
+2026-01-01 17:48:45,076 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 4
+2026-01-01 17:48:45,076 - INFO - 127.0.0.1 - code 403, message Access to ogads-pa.clients6.google.com is BLOCKED by policy.
+2026-01-01 17:48:45,076 - INFO - 127.0.0.1 - "CONNECT ogads-pa.clients6.google.com:443 HTTP/1.1" 403 -
+2026-01-01 17:48:46,077 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 4
+2026-01-01 17:48:46,077 - INFO - 127.0.0.1 - code 403, message Access to play.google.com is BLOCKED by policy.
+2026-01-01 17:48:46,077 - INFO - 127.0.0.1 - "CONNECT play.google.com:443 HTTP/1.1" 403 -
+2026-01-01 17:48:46,954 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 4
+2026-01-01 17:48:46,954 - INFO - 127.0.0.1 - code 403, message Access to play.google.com is BLOCKED by policy.
+2026-01-01 17:48:46,954 - INFO - 127.0.0.1 - "CONNECT play.google.com:443 HTTP/1.1" 403 -
+2026-01-01 17:48:48,671 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 4
+2026-01-01 17:48:48,692 - INFO - 127.0.0.1 - "CONNECT mozilla-ohttp.fastly-edge.com:443 HTTP/1.1" 200 -
+2026-01-01 17:48:49,620 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 4
+2026-01-01 17:48:49,620 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 4
+2026-01-01 17:48:49,661 - INFO - 127.0.0.1 - "GET http://detectportal.firefox.com/success.txt?ipv6 HTTP/1.1" 200 -
+2026-01-01 17:48:49,778 - INFO - 127.0.0.1 - "GET http://detectportal.firefox.com/success.txt?ipv4 HTTP/1.1" 200 -
+2026-01-01 17:48:52,699 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 4
+2026-01-01 17:48:52,699 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 17:48:52,699 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 17:48:54,716 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 4
+2026-01-01 17:48:54,745 - INFO - 127.0.0.1 - "CONNECT prod-images.merino.prod.webservices.mozgcp.net:443 HTTP/1.1" 200 -
+2026-01-01 17:49:26,037 - INFO - 127.0.0.1 - code 400, message Bad request version ('A\x9aÌs\x907l¶G')
+2026-01-01 17:49:26,038 - INFO - 127.0.0.1 - " "srÇuZUÓtoåÔ¼ÿÝ'Xpþâ~XpÊÆ~ª0À¥K "KoÕ.VÞ·Þ¸Ú°6çëc#xP±Á,"p:£i  @¢ÌÕæ¨¼ 8AÌs7l¶G" 400 -
+2026-01-01 17:54:18,917 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 4
+2026-01-01 17:54:18,929 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 4
+2026-01-01 17:54:18,939 - INFO - 127.0.0.1 - "CONNECT prod-images.merino.prod.webservices.mozgcp.net:443 HTTP/1.1" 200 -
+2026-01-01 17:54:18,951 - INFO - 127.0.0.1 - "CONNECT img-getpocket.cdn.mozilla.net:443 HTTP/1.1" 200 -
+2026-01-01 17:54:19,819 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 4
+2026-01-01 17:54:19,819 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 17:54:19,819 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 17:54:21,341 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 4
+2026-01-01 17:54:21,341 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 17:54:21,341 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 17:54:21,528 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 4
+2026-01-01 17:54:21,528 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 17:54:21,529 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 17:54:22,652 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 4
+2026-01-01 17:54:22,652 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 17:54:22,652 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 17:54:24,191 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 4
+2026-01-01 17:54:24,191 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 17:54:24,191 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 17:54:24,323 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 4
+2026-01-01 17:54:24,323 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 17:54:24,323 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 17:54:24,660 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 4
+2026-01-01 17:54:24,660 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 17:54:24,660 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 17:54:25,070 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 4
+2026-01-01 17:54:25,071 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 17:54:25,071 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 17:54:25,478 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 4
+2026-01-01 17:54:25,478 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 17:54:25,478 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 17:54:26,022 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 4
+2026-01-01 17:54:26,023 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 17:54:26,023 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 17:54:26,443 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 4
+2026-01-01 17:54:26,443 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 17:54:26,443 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 17:54:26,894 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 4
+2026-01-01 17:54:26,894 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 17:54:26,894 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 17:54:27,147 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 4
+2026-01-01 17:54:27,147 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 17:54:27,147 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 17:54:27,588 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 4
+2026-01-01 17:54:27,589 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 17:54:27,589 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 17:54:27,604 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 4
+2026-01-01 17:54:27,626 - INFO - 127.0.0.1 - "CONNECT incoming.telemetry.mozilla.org:443 HTTP/1.1" 200 -
+2026-01-01 17:54:29,506 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 4
+2026-01-01 17:54:29,534 - INFO - 127.0.0.1 - "CONNECT safebrowsing.googleapis.com:443 HTTP/1.1" 200 -
+2026-01-01 17:54:30,886 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 4
+2026-01-01 17:54:30,909 - INFO - 127.0.0.1 - "CONNECT mozilla-ohttp.fastly-edge.com:443 HTTP/1.1" 200 -
+2026-01-01 17:54:31,839 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 4
+2026-01-01 17:54:31,840 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 17:54:31,840 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 17:54:32,184 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 4
+2026-01-01 17:54:32,184 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 17:54:32,184 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 17:54:33,360 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 4
+2026-01-01 17:54:33,392 - INFO - 127.0.0.1 - "CONNECT www.instagram.com:443 HTTP/1.1" 200 -
+2026-01-01 17:54:33,708 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 4
+2026-01-01 17:54:33,715 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 4
+2026-01-01 17:54:33,716 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 4
+2026-01-01 17:54:33,716 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 4
+2026-01-01 17:54:33,716 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 4
+2026-01-01 17:54:33,716 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 4
+2026-01-01 17:54:33,732 - INFO - 127.0.0.1 - "CONNECT static.cdninstagram.com:443 HTTP/1.1" 200 -
+2026-01-01 17:54:33,732 - INFO - 127.0.0.1 - "CONNECT static.cdninstagram.com:443 HTTP/1.1" 200 -
+2026-01-01 17:54:33,732 - INFO - 127.0.0.1 - "CONNECT static.cdninstagram.com:443 HTTP/1.1" 200 -
+2026-01-01 17:54:33,732 - INFO - 127.0.0.1 - "CONNECT static.cdninstagram.com:443 HTTP/1.1" 200 -
+2026-01-01 17:54:33,734 - INFO - 127.0.0.1 - "CONNECT static.cdninstagram.com:443 HTTP/1.1" 200 -
+2026-01-01 17:54:33,734 - INFO - 127.0.0.1 - "CONNECT static.cdninstagram.com:443 HTTP/1.1" 200 -
+2026-01-01 17:54:34,137 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 4
+2026-01-01 17:54:35,159 - INFO - 127.0.0.1 - "CONNECT www.facebook.com:443 HTTP/1.1" 200 -
+2026-01-01 17:54:36,124 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 4
+2026-01-01 17:54:36,125 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 17:54:36,125 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 17:54:44,118 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 4
+2026-01-01 17:54:44,140 - INFO - 127.0.0.1 - "CONNECT merino.services.mozilla.com:443 HTTP/1.1" 200 -
+2026-01-01 17:54:56,328 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 5
+2026-01-01 17:54:56,328 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 17:54:56,329 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 17:55:11,365 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 5
+2026-01-01 17:55:11,365 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 5
+2026-01-01 17:55:11,398 - INFO - 127.0.0.1 - "GET http://detectportal.firefox.com/success.txt?ipv6 HTTP/1.1" 200 -
+2026-01-01 17:55:11,400 - INFO - 127.0.0.1 - "GET http://detectportal.firefox.com/success.txt?ipv4 HTTP/1.1" 200 -
+2026-01-01 17:55:14,292 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 5
+2026-01-01 17:55:14,292 - INFO - 127.0.0.1 - code 403, message Access to www.instagram.com is BLOCKED by policy.
+2026-01-01 17:55:14,292 - INFO - 127.0.0.1 - "CONNECT www.instagram.com:443 HTTP/1.1" 403 -
+2026-01-01 17:55:24,086 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 5
+2026-01-01 17:55:24,087 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 17:55:24,087 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 17:55:29,572 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 5
+2026-01-01 17:55:29,574 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 17:55:29,574 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 17:55:29,689 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 5
+2026-01-01 17:55:29,690 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 17:55:29,690 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 17:55:30,544 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 5
+2026-01-01 17:55:30,544 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 17:55:30,544 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 17:56:03,433 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 5
+2026-01-01 17:56:03,433 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 5
+2026-01-01 17:56:03,463 - INFO - 127.0.0.1 - "GET http://detectportal.firefox.com/success.txt?ipv4 HTTP/1.1" 200 -
+2026-01-01 17:56:03,465 - INFO - 127.0.0.1 - "GET http://detectportal.firefox.com/success.txt?ipv6 HTTP/1.1" 200 -
+2026-01-01 17:56:22,470 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 5
+2026-01-01 17:56:23,683 - INFO - 127.0.0.1 - "CONNECT img-getpocket.cdn.mozilla.net:443 HTTP/1.1" 200 -
+2026-01-01 17:57:10,471 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 5
+2026-01-01 17:57:15,478 - ERROR - Request failed: [Errno 8] nodename nor servname provided, or not known
+2026-01-01 17:57:15,479 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 5
+2026-01-01 17:57:15,480 - INFO - 127.0.0.1 - code 500, message Proxy Error: [Errno 8] nodename nor servname provided, or not known
+2026-01-01 17:57:15,480 - INFO - 127.0.0.1 - "GET http://bad-site-123.local/ HTTP/1.1" 500 -
+2026-01-01 17:57:15,543 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 5
+2026-01-01 17:57:15,570 - INFO - 127.0.0.1 - "CONNECT incoming.telemetry.mozilla.org:443 HTTP/1.1" 200 -
+2026-01-01 17:57:15,577 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 5
+2026-01-01 17:57:17,484 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 5
+2026-01-01 17:57:17,518 - INFO - 127.0.0.1 - "CONNECT mozilla-ohttp.fastly-edge.com:443 HTTP/1.1" 200 -
+2026-01-01 17:57:20,579 - ERROR - Request failed: [Errno 8] nodename nor servname provided, or not known
+2026-01-01 17:57:20,581 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 5
+2026-01-01 17:57:20,581 - INFO - 127.0.0.1 - code 500, message Proxy Error: [Errno 8] nodename nor servname provided, or not known
+2026-01-01 17:57:20,581 - INFO - 127.0.0.1 - "GET http://bad-site-123.local/favicon.ico HTTP/1.1" 500 -
+2026-01-01 17:57:32,592 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 5
+2026-01-01 17:57:32,593 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 17:57:32,593 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 17:57:34,014 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 5
+2026-01-01 17:57:39,016 - ERROR - Request failed: [Errno 8] nodename nor servname provided, or not known
+2026-01-01 17:57:39,017 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 5
+2026-01-01 17:57:39,018 - INFO - 127.0.0.1 - code 500, message Proxy Error: [Errno 8] nodename nor servname provided, or not known
+2026-01-01 17:57:39,018 - INFO - 127.0.0.1 - "GET http://bad-site-123.local/ HTTP/1.1" 500 -
+2026-01-01 17:58:04,274 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 5
+2026-01-01 17:58:09,276 - ERROR - Request failed: [Errno 8] nodename nor servname provided, or not known
+2026-01-01 17:58:09,277 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 5
+2026-01-01 17:58:09,277 - WARNING - Auto-blacklisting bad-site-123.local due to high error rate (4)
+2026-01-01 17:58:09,278 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 6
+2026-01-01 17:58:09,278 - INFO - 127.0.0.1 - code 500, message Proxy Error: [Errno 8] nodename nor servname provided, or not known
+2026-01-01 17:58:09,278 - INFO - 127.0.0.1 - "GET http://bad-site-123.local/ HTTP/1.1" 500 -
+2026-01-01 17:58:10,977 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 6
+2026-01-01 17:58:10,977 - INFO - 127.0.0.1 - code 403, message Access to bad-site-123.local is BLOCKED by policy.
+2026-01-01 17:58:10,977 - INFO - 127.0.0.1 - "GET http://bad-site-123.local/ HTTP/1.1" 403 -
+2026-01-01 17:58:36,278 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 6
+2026-01-01 17:58:36,278 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 17:58:36,279 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 17:58:37,791 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 6
+2026-01-01 17:58:37,792 - INFO - 127.0.0.1 - code 403, message Access to www.instagram.com is BLOCKED by policy.
+2026-01-01 17:58:37,792 - INFO - 127.0.0.1 - "CONNECT www.instagram.com:443 HTTP/1.1" 403 -
+2026-01-01 17:59:44,612 - INFO - Rules reloaded. Whitelist: 0, Blacklist: 6
+2026-01-01 17:59:44,635 - INFO - 127.0.0.1 - "CONNECT ads.mozilla.org:443 HTTP/1.1" 200 -
+2026-01-01 18:05:14,119 - INFO - Admin GUI started on port 5000
+2026-01-01 18:05:14,119 - INFO - Starting Proxy Server on 0.0.0.0:8080
+2026-01-01 18:05:14,125 - INFO - Rules updated. Whitelist: 0, Blacklist: 6
+2026-01-01 18:05:48,843 - INFO - 127.0.0.1 - "CONNECT mozilla-ohttp.fastly-edge.com:443 HTTP/1.1" 200 -
+2026-01-01 18:05:49,309 - INFO - 127.0.0.1 - "CONNECT incoming.telemetry.mozilla.org:443 HTTP/1.1" 200 -
+2026-01-01 18:06:13,049 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 18:06:13,049 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:06:13,294 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 18:06:13,295 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:06:13,339 - INFO - 127.0.0.1 - "CONNECT img-getpocket.cdn.mozilla.net:443 HTTP/1.1" 200 -
+2026-01-01 18:06:14,401 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 18:06:14,401 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:06:14,630 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 18:06:14,630 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:06:14,835 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 18:06:14,836 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:06:15,274 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 18:06:15,275 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:06:15,950 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 18:06:15,951 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:06:16,645 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 18:06:16,645 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:06:17,132 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 18:06:17,132 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:06:17,353 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 18:06:17,353 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:06:18,474 - INFO - 127.0.0.1 - code 403, message Access to example.org is BLOCKED by policy.
+2026-01-01 18:06:18,474 - INFO - 127.0.0.1 - "CONNECT example.org:443 HTTP/1.1" 403 -
+2026-01-01 18:06:18,477 - INFO - 127.0.0.1 - code 501, message Unsupported method ('GET')
+2026-01-01 18:06:18,477 - INFO - 127.0.0.1 - "GET http://example.org/ HTTP/1.1" 501 -
+2026-01-01 18:06:18,499 - INFO - 127.0.0.1 - code 501, message Unsupported method ('GET')
+2026-01-01 18:06:18,500 - INFO - 127.0.0.1 - "GET http://example.org/favicon.ico HTTP/1.1" 501 -
+2026-01-01 18:06:27,470 - INFO - 127.0.0.1 - "CONNECT prod-images.merino.prod.webservices.mozgcp.net:443 HTTP/1.1" 200 -
+2026-01-01 18:06:31,706 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 18:06:31,706 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:06:31,799 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 18:06:31,800 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:06:33,286 - INFO - 127.0.0.1 - code 403, message Access to www.instagram.com is BLOCKED by policy.
+2026-01-01 18:06:33,286 - INFO - 127.0.0.1 - "CONNECT www.instagram.com:443 HTTP/1.1" 403 -
+2026-01-01 18:06:55,554 - INFO - Rules updated. Whitelist: 0, Blacklist: 5
+2026-01-01 18:06:57,398 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 18:06:57,398 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:06:57,949 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 18:06:57,949 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:07:00,865 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 18:07:00,865 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:07:01,704 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 18:07:01,705 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:07:02,854 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 18:07:02,854 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:07:04,699 - INFO - 127.0.0.1 - "CONNECT www.instagram.com:443 HTTP/1.1" 200 -
+2026-01-01 18:07:05,204 - INFO - 127.0.0.1 - "CONNECT www.facebook.com:443 HTTP/1.1" 200 -
+2026-01-01 18:07:13,370 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 18:07:13,371 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:07:13,842 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 18:07:13,843 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:07:14,728 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 18:07:14,728 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:07:15,543 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 18:07:15,543 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:07:21,658 - INFO - Rules updated. Whitelist: 0, Blacklist: 4
+2026-01-01 18:07:25,063 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 200 -
+2026-01-01 18:07:26,001 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 200 -
+2026-01-01 18:07:26,356 - INFO - 127.0.0.1 - "CONNECT csp.withgoogle.com:443 HTTP/1.1" 200 -
+2026-01-01 18:07:26,463 - INFO - 127.0.0.1 - "CONNECT ogads-pa.clients6.google.com:443 HTTP/1.1" 200 -
+2026-01-01 18:07:26,568 - INFO - 127.0.0.1 - "CONNECT ogads-pa.clients6.google.com:443 HTTP/1.1" 200 -
+2026-01-01 18:07:27,455 - INFO - 127.0.0.1 - "CONNECT play.google.com:443 HTTP/1.1" 200 -
+2026-01-01 18:07:27,622 - INFO - 127.0.0.1 - "CONNECT play.google.com:443 HTTP/1.1" 200 -
+2026-01-01 18:08:40,054 - INFO - 127.0.0.1 - "CONNECT push.services.mozilla.com:443 HTTP/1.1" 200 -
+2026-01-01 18:08:40,107 - INFO - 127.0.0.1 - "CONNECT push.services.mozilla.com:443 HTTP/1.1" 200 -
+2026-01-01 18:09:12,949 - INFO - 127.0.0.1 - "CONNECT encrypted-tbn0.gstatic.com:443 HTTP/1.1" 200 -
+2026-01-01 18:09:14,577 - INFO - 127.0.0.1 - "CONNECT www.googleadservices.com:443 HTTP/1.1" 200 -
+2026-01-01 18:09:14,754 - INFO - 127.0.0.1 - "CONNECT www.googletagmanager.com:443 HTTP/1.1" 200 -
+2026-01-01 18:09:14,754 - INFO - 127.0.0.1 - "CONNECT www.googletagmanager.com:443 HTTP/1.1" 200 -
+2026-01-01 18:09:15,849 - INFO - 127.0.0.1 - "CONNECT www.wikipedia.org:443 HTTP/1.1" 200 -
+2026-01-01 18:09:29,198 - INFO - Rules updated. Whitelist: 0, Blacklist: 5
+2026-01-01 18:09:30,159 - WARNING - Terminating active connection to www.wikipedia.org due to new blacklist rule.
+2026-01-01 18:09:45,568 - INFO - 127.0.0.1 - "CONNECT www.gstatic.com:443 HTTP/1.1" 200 -
+2026-01-01 18:09:57,899 - INFO - 127.0.0.1 - code 400, message Bad request version ('\x93GÛÏ\x8b\x13å_;W\x82\x9cG³}`Ó=LzMÙÎ¢]·EÚÿ\x8c\x17\x03\x03\x00')
+2026-01-01 18:09:57,900 - INFO - 127.0.0.1 - " E:MI¯<l[¡W~3D&LªB'WBX	¡DI¬¦N)V-_°kþ:u&UüÊõ	µcI²æL°b!E C2ù,?©Sýõ³«1=	çUé´c±®ä Â[¤û-d¦ö÷_CL;GÎ;#+Ö¯ïùjØÉû§Â}x+ GÛÏå_;WG³}`Ó=LzMÙÎ¢]·EÚÿ " 400 -
+2026-01-01 18:10:04,112 - INFO - 127.0.0.1 - code 403, message Access to wikipedia.org is BLOCKED by policy.
+2026-01-01 18:10:04,112 - INFO - 127.0.0.1 - "CONNECT wikipedia.org:443 HTTP/1.1" 403 -
+2026-01-01 18:10:58,356 - INFO - 127.0.0.1 - "CONNECT lh3.googleusercontent.com:443 HTTP/1.1" 200 -
+2026-01-01 18:11:00,181 - INFO - 127.0.0.1 - code 502, message Bad Gateway: [Errno 8] nodename nor servname provided, or not known
+2026-01-01 18:11:00,181 - INFO - 127.0.0.1 - "CONNECT chartgpt.com:443 HTTP/1.1" 502 -
+2026-01-01 18:11:00,187 - INFO - 127.0.0.1 - code 501, message Unsupported method ('GET')
+2026-01-01 18:11:00,187 - INFO - 127.0.0.1 - "GET http://chartgpt.com/ HTTP/1.1" 501 -
+2026-01-01 18:11:00,228 - INFO - 127.0.0.1 - code 501, message Unsupported method ('GET')
+2026-01-01 18:11:00,228 - INFO - 127.0.0.1 - "GET http://chartgpt.com/favicon.ico HTTP/1.1" 501 -
+2026-01-01 18:11:50,829 - INFO - 127.0.0.1 - code 501, message Unsupported method ('GET')
+2026-01-01 18:11:50,829 - INFO - 127.0.0.1 - "GET http://chartgpt.com/ HTTP/1.1" 501 -
+2026-01-01 18:11:51,330 - INFO - 127.0.0.1 - code 501, message Unsupported method ('GET')
+2026-01-01 18:11:51,330 - INFO - 127.0.0.1 - "GET http://chartgpt.com/ HTTP/1.1" 501 -
+2026-01-01 18:11:51,654 - INFO - 127.0.0.1 - code 501, message Unsupported method ('GET')
+2026-01-01 18:11:51,654 - INFO - 127.0.0.1 - "GET http://chartgpt.com/ HTTP/1.1" 501 -
+2026-01-01 18:11:52,646 - INFO - 127.0.0.1 - code 501, message Unsupported method ('GET')
+2026-01-01 18:11:52,646 - INFO - 127.0.0.1 - "GET http://chartgpt.com/ HTTP/1.1" 501 -
+2026-01-01 18:11:52,977 - INFO - 127.0.0.1 - code 501, message Unsupported method ('GET')
+2026-01-01 18:11:52,978 - INFO - 127.0.0.1 - "GET http://chartgpt.com/ HTTP/1.1" 501 -
+2026-01-01 18:11:53,221 - INFO - 127.0.0.1 - code 501, message Unsupported method ('GET')
+2026-01-01 18:11:53,221 - INFO - 127.0.0.1 - "GET http://chartgpt.com/ HTTP/1.1" 501 -
+2026-01-01 18:11:53,429 - INFO - 127.0.0.1 - code 501, message Unsupported method ('GET')
+2026-01-01 18:11:53,429 - INFO - 127.0.0.1 - "GET http://chartgpt.com/ HTTP/1.1" 501 -
+2026-01-01 18:11:53,583 - INFO - 127.0.0.1 - code 501, message Unsupported method ('GET')
+2026-01-01 18:11:53,583 - INFO - 127.0.0.1 - "GET http://chartgpt.com/ HTTP/1.1" 501 -
+2026-01-01 18:12:00,513 - INFO - 127.0.0.1 - code 501, message Unsupported method ('GET')
+2026-01-01 18:12:00,514 - INFO - 127.0.0.1 - "GET http://chartgpt.com/ HTTP/1.1" 501 -
+2026-01-01 18:12:09,316 - INFO - 127.0.0.1 - "CONNECT www.mozilla.org:443 HTTP/1.1" 200 -
+2026-01-01 18:12:10,440 - INFO - 127.0.0.1 - "CONNECT www.firefox.com:443 HTTP/1.1" 200 -
+2026-01-01 18:12:10,894 - INFO - 127.0.0.1 - "CONNECT transcend-cdn.com:443 HTTP/1.1" 200 -
+2026-01-01 18:12:11,012 - INFO - 127.0.0.1 - "CONNECT transcend-cdn.com:443 HTTP/1.1" 200 -
+2026-01-01 18:12:11,965 - INFO - 127.0.0.1 - "CONNECT www.google-analytics.com:443 HTTP/1.1" 200 -
+2026-01-01 18:13:17,356 - INFO - 127.0.0.1 - code 501, message Unsupported method ('GET')
+2026-01-01 18:13:17,356 - INFO - 127.0.0.1 - "GET http://chartgpt.com/ HTTP/1.1" 501 -
+2026-01-01 18:14:29,666 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 200 -
+2026-01-01 18:14:29,905 - INFO - 127.0.0.1 - "CONNECT csp.withgoogle.com:443 HTTP/1.1" 200 -
+2026-01-01 18:14:29,925 - INFO - 127.0.0.1 - "CONNECT www.gstatic.com:443 HTTP/1.1" 200 -
+2026-01-01 18:14:29,925 - INFO - 127.0.0.1 - "CONNECT www.gstatic.com:443 HTTP/1.1" 200 -
+2026-01-01 18:14:29,925 - INFO - 127.0.0.1 - "CONNECT www.gstatic.com:443 HTTP/1.1" 200 -
+2026-01-01 18:14:29,925 - INFO - 127.0.0.1 - "CONNECT www.gstatic.com:443 HTTP/1.1" 200 -
+2026-01-01 18:14:30,989 - INFO - 127.0.0.1 - "CONNECT ogads-pa.clients6.google.com:443 HTTP/1.1" 200 -
+2026-01-01 18:14:30,991 - INFO - 127.0.0.1 - "CONNECT play.google.com:443 HTTP/1.1" 200 -
+2026-01-01 18:14:44,685 - INFO - 127.0.0.1 - "CONNECT ads.mozilla.org:443 HTTP/1.1" 200 -
+2026-01-01 18:18:43,530 - INFO - Admin GUI started on port 5000
+2026-01-01 18:18:43,530 - INFO - Starting Proxy Server on 0.0.0.0:8080
+2026-01-01 18:18:43,535 - INFO - Rules updated. Whitelist: 0, Blacklist: 5
+2026-01-01 18:18:47,550 - INFO - 127.0.0.1 - "CONNECT img-getpocket.cdn.mozilla.net:443 HTTP/1.1" 200 -
+2026-01-01 18:18:47,551 - INFO - 127.0.0.1 - "GET http://detectportal.firefox.com/success.txt?ipv6 HTTP/1.1" 200 -
+2026-01-01 18:18:47,551 - INFO - 127.0.0.1 - "GET http://detectportal.firefox.com/success.txt?ipv4 HTTP/1.1" 200 -
+2026-01-01 18:18:47,672 - INFO - 127.0.0.1 - "CONNECT prod-images.merino.prod.webservices.mozgcp.net:443 HTTP/1.1" 200 -
+2026-01-01 18:18:51,298 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 200 -
+2026-01-01 18:18:56,489 - INFO - 127.0.0.1 - "CONNECT mozilla-ohttp.fastly-edge.com:443 HTTP/1.1" 200 -
+2026-01-01 18:18:56,801 - INFO - 127.0.0.1 - "CONNECT incoming.telemetry.mozilla.org:443 HTTP/1.1" 200 -
+2026-01-01 18:19:02,423 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 200 -
+2026-01-01 18:19:38,422 - INFO - 127.0.0.1 - "GET http://detectportal.firefox.com/success.txt?ipv6 HTTP/1.1" 200 -
+2026-01-01 18:19:38,529 - INFO - 127.0.0.1 - "GET http://detectportal.firefox.com/success.txt?ipv4 HTTP/1.1" 200 -
+2026-01-01 18:19:58,369 - ERROR - Request failed: [Errno 8] nodename nor servname provided, or not known
+2026-01-01 18:19:58,370 - INFO - 127.0.0.1 - code 500, message Proxy Error: [Errno 8] nodename nor servname provided, or not known
+2026-01-01 18:19:58,370 - INFO - 127.0.0.1 - "GET http://chartgpt.com/ HTTP/1.1" 500 -
+2026-01-01 18:20:10,863 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 200 -
+2026-01-01 18:20:11,114 - INFO - 127.0.0.1 - "CONNECT csp.withgoogle.com:443 HTTP/1.1" 200 -
+2026-01-01 18:20:11,165 - INFO - 127.0.0.1 - "CONNECT ogads-pa.clients6.google.com:443 HTTP/1.1" 200 -
+2026-01-01 18:20:12,165 - INFO - 127.0.0.1 - "CONNECT encrypted-tbn0.gstatic.com:443 HTTP/1.1" 200 -
+2026-01-01 18:20:12,171 - INFO - 127.0.0.1 - "CONNECT play.google.com:443 HTTP/1.1" 200 -
+2026-01-01 18:20:13,305 - INFO - 127.0.0.1 - "CONNECT lh3.googleusercontent.com:443 HTTP/1.1" 200 -
+2026-01-01 18:20:14,282 - INFO - 127.0.0.1 - "CONNECT www.googleadservices.com:443 HTTP/1.1" 200 -
+2026-01-01 18:20:14,370 - INFO - 127.0.0.1 - "CONNECT www.googletagmanager.com:443 HTTP/1.1" 200 -
+2026-01-01 18:20:14,507 - INFO - 127.0.0.1 - "CONNECT www.gstatic.com:443 HTTP/1.1" 200 -
+2026-01-01 18:20:14,508 - INFO - 127.0.0.1 - "CONNECT fonts.gstatic.com:443 HTTP/1.1" 200 -
+2026-01-01 18:20:14,747 - INFO - 127.0.0.1 - "CONNECT www.youtube.com:443 HTTP/1.1" 200 -
+2026-01-01 18:20:15,137 - INFO - 127.0.0.1 - "CONNECT fonts.gstatic.com:443 HTTP/1.1" 200 -
+2026-01-01 18:20:15,300 - INFO - 127.0.0.1 - "CONNECT googleads.g.doubleclick.net:443 HTTP/1.1" 200 -
+2026-01-01 18:20:15,301 - INFO - 127.0.0.1 - "CONNECT static.doubleclick.net:443 HTTP/1.1" 200 -
+2026-01-01 18:20:15,929 - INFO - 127.0.0.1 - "CONNECT jnn-pa.googleapis.com:443 HTTP/1.1" 200 -
+2026-01-01 18:20:17,457 - INFO - 127.0.0.1 - "CONNECT chatgpt.com:443 HTTP/1.1" 200 -
+2026-01-01 18:20:18,141 - INFO - 127.0.0.1 - "CONNECT chatgpt.com:443 HTTP/1.1" 200 -
+2026-01-01 18:20:18,415 - INFO - 127.0.0.1 - "CONNECT ab.chatgpt.com:443 HTTP/1.1" 200 -
+2026-01-01 18:20:18,789 - INFO - 127.0.0.1 - "CONNECT persistent.oaistatic.com:443 HTTP/1.1" 200 -
+2026-01-01 18:20:18,789 - INFO - 127.0.0.1 - "CONNECT persistent.oaistatic.com:443 HTTP/1.1" 200 -
+2026-01-01 18:20:18,789 - INFO - 127.0.0.1 - "CONNECT persistent.oaistatic.com:443 HTTP/1.1" 200 -
+2026-01-01 18:20:18,789 - INFO - 127.0.0.1 - "CONNECT persistent.oaistatic.com:443 HTTP/1.1" 200 -
+2026-01-01 18:20:18,789 - INFO - 127.0.0.1 - "CONNECT persistent.oaistatic.com:443 HTTP/1.1" 200 -
+2026-01-01 18:20:18,789 - INFO - 127.0.0.1 - "CONNECT persistent.oaistatic.com:443 HTTP/1.1" 200 -
+2026-01-01 18:20:49,041 - INFO - Rules updated. Whitelist: 0, Blacklist: 6
+2026-01-01 18:20:49,643 - WARNING - Terminating active connection to ab.chatgpt.com due to new blacklist rule.
+2026-01-01 18:20:49,838 - WARNING - Terminating active connection to chatgpt.com due to new blacklist rule.
+2026-01-01 18:20:56,970 - INFO - 127.0.0.1 - "CONNECT www.gstatic.com:443 HTTP/1.1" 200 -
+2026-01-01 18:20:57,001 - INFO - 127.0.0.1 - "CONNECT www.gstatic.com:443 HTTP/1.1" 200 -
+2026-01-01 18:21:04,346 - INFO - 127.0.0.1 - code 400, message Bad request version ('\x975\x90Í\x1a/')
+2026-01-01 18:21:04,347 - INFO - 127.0.0.1 - "!HºçÝ²t1UHdä!_$a!cE"î¼sÐãÙQ!$ÚÁaÍ±¬Í£©bÃúzÏñtVzýp@;>IÏ>2*¿;*8Le(à ÀjFÕtBZnÌ$¾í$Ônó×RÄBMrúM´3j |GîIÎ;ÏPÿu¡}Ù]Á>ãû+þ&©vÈ|q}3à¡³|Ì-{2VÓ×´E¨oÕÛª,)ÇÉh¤òZF"±ø^LÙ&akÊÅT®©'¡ïR3½×â»5Í/" 400 -
+2026-01-01 18:21:07,093 - INFO - 127.0.0.1 - code 403, message Access to chatgpt.com is BLOCKED by policy.
+2026-01-01 18:21:07,094 - INFO - 127.0.0.1 - "CONNECT chatgpt.com:443 HTTP/1.1" 403 -
+2026-01-01 18:21:44,217 - INFO - 127.0.0.1 - code 400, message Bad request version ('\x93\x87\x92`\x13¨\x99ÔÈ')
+2026-01-01 18:21:44,217 - INFO - 127.0.0.1 - " "daH=Ê^ß^±ªæ,äFclÉ¿ÿ1ïáséBá "eâ^çÅM³WJÕVû=«âñq	õH jæùFC RËEG9Û­`¨ÔÈ" 400 -
+2026-01-01 18:24:31,172 - INFO - 127.0.0.1 - "CONNECT safebrowsing.googleapis.com:443 HTTP/1.1" 200 -
+2026-01-01 18:24:46,198 - INFO - 127.0.0.1 - "CONNECT merino.services.mozilla.com:443 HTTP/1.1" 200 -
+2026-01-01 18:25:40,937 - INFO - 127.0.0.1 - "CONNECT incoming.telemetry.mozilla.org:443 HTTP/1.1" 200 -
+2026-01-01 18:29:46,208 - INFO - 127.0.0.1 - "CONNECT ads.mozilla.org:443 HTTP/1.1" 200 -
+2026-01-01 18:32:57,612 - INFO - 127.0.0.1 - "CONNECT mozilla-ohttp.fastly-edge.com:443 HTTP/1.1" 200 -
+2026-01-01 18:36:38,291 - INFO - 127.0.0.1 - "CONNECT firefox.settings.services.mozilla.com:443 HTTP/1.1" 200 -
+2026-01-01 18:36:38,453 - INFO - 127.0.0.1 - "CONNECT prod-images.merino.prod.webservices.mozgcp.net:443 HTTP/1.1" 200 -
+2026-01-01 18:36:38,467 - INFO - 127.0.0.1 - "CONNECT img-getpocket.cdn.mozilla.net:443 HTTP/1.1" 200 -
+2026-01-01 18:36:39,513 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 200 -
+2026-01-01 18:36:39,786 - INFO - 127.0.0.1 - "CONNECT encrypted-tbn0.gstatic.com:443 HTTP/1.1" 200 -
+2026-01-01 18:36:45,112 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 200 -
+2026-01-01 18:36:45,348 - INFO - 127.0.0.1 - "CONNECT incoming.telemetry.mozilla.org:443 HTTP/1.1" 200 -
+2026-01-01 18:36:45,372 - INFO - 127.0.0.1 - "CONNECT csp.withgoogle.com:443 HTTP/1.1" 200 -
+2026-01-01 18:36:45,418 - INFO - 127.0.0.1 - "CONNECT www.gstatic.com:443 HTTP/1.1" 200 -
+2026-01-01 18:36:45,464 - INFO - 127.0.0.1 - "CONNECT ogads-pa.clients6.google.com:443 HTTP/1.1" 200 -
+2026-01-01 18:36:47,477 - INFO - 127.0.0.1 - "CONNECT play.google.com:443 HTTP/1.1" 200 -
+2026-01-01 18:36:48,316 - INFO - 127.0.0.1 - "CONNECT mozilla-ohttp.fastly-edge.com:443 HTTP/1.1" 200 -
+2026-01-01 18:37:14,162 - INFO - 127.0.0.1 - "CONNECT mail.google.com:443 HTTP/1.1" 200 -
+2026-01-01 18:37:15,071 - INFO - 127.0.0.1 - "CONNECT accounts.google.com:443 HTTP/1.1" 200 -
+2026-01-01 18:37:15,693 - INFO - 127.0.0.1 - "CONNECT workspace.google.com:443 HTTP/1.1" 200 -
+2026-01-01 18:37:15,847 - INFO - 127.0.0.1 - "CONNECT www.gstatic.com:443 HTTP/1.1" 200 -
+2026-01-01 18:37:15,849 - INFO - 127.0.0.1 - "CONNECT www.gstatic.com:443 HTTP/1.1" 200 -
+2026-01-01 18:37:15,856 - INFO - 127.0.0.1 - "CONNECT fonts.googleapis.com:443 HTTP/1.1" 200 -
+2026-01-01 18:37:16,188 - INFO - 127.0.0.1 - "CONNECT www.gstatic.com:443 HTTP/1.1" 200 -
+2026-01-01 18:37:16,189 - INFO - 127.0.0.1 - "CONNECT lh3.googleusercontent.com:443 HTTP/1.1" 200 -
+2026-01-01 18:37:16,203 - INFO - 127.0.0.1 - "CONNECT www.googletagmanager.com:443 HTTP/1.1" 200 -
+2026-01-01 18:37:16,242 - INFO - 127.0.0.1 - "CONNECT fonts.gstatic.com:443 HTTP/1.1" 200 -
+2026-01-01 18:37:16,257 - INFO - 127.0.0.1 - "CONNECT ssl.google-analytics.com:443 HTTP/1.1" 200 -
+2026-01-01 18:37:16,426 - INFO - 127.0.0.1 - "CONNECT apis.google.com:443 HTTP/1.1" 200 -
+2026-01-01 18:37:16,618 - INFO - 127.0.0.1 - "CONNECT feedback-pa.clients6.google.com:443 HTTP/1.1" 200 -
+2026-01-01 18:37:16,813 - INFO - 127.0.0.1 - "CONNECT www.googletagmanager.com:443 HTTP/1.1" 200 -
+2026-01-01 18:37:16,982 - INFO - 127.0.0.1 - "CONNECT analytics.google.com:443 HTTP/1.1" 200 -
+2026-01-01 18:37:16,983 - INFO - 127.0.0.1 - "CONNECT www.google.co.in:443 HTTP/1.1" 200 -
+2026-01-01 18:37:17,014 - INFO - 127.0.0.1 - "CONNECT stats.g.doubleclick.net:443 HTTP/1.1" 200 -
+2026-01-01 18:37:17,142 - INFO - 127.0.0.1 - "CONNECT ad.doubleclick.net:443 HTTP/1.1" 200 -
+2026-01-01 18:37:17,142 - INFO - 127.0.0.1 - "CONNECT ad.doubleclick.net:443 HTTP/1.1" 200 -
+2026-01-01 18:37:17,143 - INFO - 127.0.0.1 - "CONNECT 2507573.fls.doubleclick.net:443 HTTP/1.1" 200 -
+2026-01-01 18:37:17,143 - INFO - 127.0.0.1 - "CONNECT 2507573.fls.doubleclick.net:443 HTTP/1.1" 200 -
+2026-01-01 18:37:17,241 - INFO - 127.0.0.1 - "CONNECT googleads.g.doubleclick.net:443 HTTP/1.1" 200 -
+2026-01-01 18:37:17,427 - INFO - 127.0.0.1 - "CONNECT adservice.google.com:443 HTTP/1.1" 200 -
+2026-01-01 18:37:17,430 - INFO - 127.0.0.1 - "CONNECT adservice.google.com:443 HTTP/1.1" 200 -
+2026-01-01 18:37:27,202 - INFO - Rules updated. Whitelist: 0, Blacklist: 7
+2026-01-01 18:37:27,408 - WARNING - Terminating active connection to workspace.google.com due to new blacklist rule.
+2026-01-01 18:37:27,442 - WARNING - Terminating active connection to www.google.com due to new blacklist rule.
+2026-01-01 18:37:27,592 - WARNING - Terminating active connection to adservice.google.com due to new blacklist rule.
+2026-01-01 18:37:27,618 - WARNING - Terminating active connection to www.google.com due to new blacklist rule.
+2026-01-01 18:37:27,688 - WARNING - Terminating active connection to ogads-pa.clients6.google.com due to new blacklist rule.
+2026-01-01 18:37:27,713 - WARNING - Terminating active connection to accounts.google.com due to new blacklist rule.
+2026-01-01 18:37:27,731 - WARNING - Terminating active connection to play.google.com due to new blacklist rule.
+2026-01-01 18:37:27,959 - WARNING - Terminating active connection to apis.google.com due to new blacklist rule.
+2026-01-01 18:37:28,053 - WARNING - Terminating active connection to mail.google.com due to new blacklist rule.
+2026-01-01 18:37:28,102 - WARNING - Terminating active connection to analytics.google.com due to new blacklist rule.
+2026-01-01 18:37:28,169 - WARNING - Terminating active connection to feedback-pa.clients6.google.com due to new blacklist rule.
+2026-01-01 18:37:29,750 - INFO - 127.0.0.1 - code 400, message Bad request syntax ('\x17\x03\x03\x00A{é¸w;\x8c\x8fÓ%nM\x7f\x94àmý;Øá;!ì\x1b')
+2026-01-01 18:37:29,751 - INFO - 127.0.0.1 - " A{é¸w;Ó%nMàmý;Øá;!ì" 400 -
+2026-01-01 18:37:32,363 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 18:37:32,363 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:37:32,376 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 18:37:32,377 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:37:32,584 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 18:37:32,584 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:37:35,481 - INFO - 127.0.0.1 - code 400, message Bad request version ('g\x12Ð_Å¼¸\x98ÜmtI/¹çó.\x134à\x00d\x1ber\x90{ú¬\x91b\x96b\x8e3\x03{Õ\x9ePD\x14nÁj\x08GfËn')
+2026-01-01 18:37:35,481 - INFO - 127.0.0.1 - "!yN$POJbÄ#k¨â¤¸rÕ0îºJCrc|Êþs`ÊÄQkw©DÍ½8E¥âØ[Ä£wJâÀ´Ì£cñ Ø«&½÷#7áºù_ß\1T·ÕZÿÆmiÁ5¼¹»w o gÐ_Å¼¸ÜmtI/¹çó.4à der{ú¬bb3{ÕPDnÁjGfËn" 400 -
+2026-01-01 18:37:35,880 - INFO - 127.0.0.1 - code 403, message Access to workspace.google.com is BLOCKED by policy.
+2026-01-01 18:37:35,881 - INFO - 127.0.0.1 - "CONNECT workspace.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:37:35,901 - INFO - 127.0.0.1 - code 400, message Bad request version ('-ª\x17(y}1Õ`')
+2026-01-01 18:37:35,901 - INFO - 127.0.0.1 - "I:-ª(y}1Õ`" 400 -
+2026-01-01 18:37:36,065 - INFO - 127.0.0.1 - code 403, message Access to workspace.google.com is BLOCKED by policy.
+2026-01-01 18:37:36,065 - INFO - 127.0.0.1 - "CONNECT workspace.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:37:42,247 - INFO - Rules updated. Whitelist: 1, Blacklist: 7
+2026-01-01 18:37:43,840 - INFO - 127.0.0.1 - code 400, message Bad request syntax ('\x17\x03\x03\x00"»\x04@¥\x17\x12=\x0e\x94[Ó2ª\x91\x87á')
+2026-01-01 18:37:43,840 - INFO - 127.0.0.1 - " "»@¥=[Ó2ªá" 400 -
+2026-01-01 18:37:45,823 - INFO - 127.0.0.1 - code 403, message Access to workspace.google.com is BLOCKED by policy.
+2026-01-01 18:37:45,823 - INFO - 127.0.0.1 - "CONNECT workspace.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:37:54,093 - INFO - 127.0.0.1 - code 400, message Bad request version ('\x0f\x8d\x11Ð\x0fð¿äfµ8±')
+2026-01-01 18:37:54,093 - INFO - 127.0.0.1 - " "øf¾]UïS£ôjï<½Äad¾ÂýñÀ;äE r2Ø "WJ}]l1^èD¤Cøhh·Íj*Ë°¿sÎ?|f"v ^fDeÐð¿äfµ8±" 400 -
+2026-01-01 18:38:16,208 - INFO - 127.0.0.1 - code 400, message Bad request version ('\x94ø¦Tû,\x90\x9d|\x9b')
+2026-01-01 18:38:16,209 - INFO - 127.0.0.1 - " b#&ZÌÌãÔfù(¿ìê;Frç§ËAû(hÜ½¶"etDf¦¡[ãþGI	vhí-*5Iº$ïpX<èï<Ú£ÅFMÙúÏ5Y®úso)E¦îrQqDA ¸dñe[J¾È¶|èRÞOÁÌÅòÐËwy ".si`ëQsJ¦KÔ0¤kû`mK[1 ÇT¡(Ä» b+"µDö×GT<PÅÔÌQ°ÎÇÍ5ïQS²ÙF@(zøþâEÉ1QiïÛdéþmÂf©õ¡Ã|÷_1Pþø¦Tû,|" 400 -
+2026-01-01 18:38:21,342 - INFO - 127.0.0.1 - code 400, message Bad request version ('ñ@&Ê\x89\xadÃ\x17\x03\x03\x00\x13²M>\x07Ä\x04^ïüO$¡\x11\x9cäÐ=xp')
+2026-01-01 18:38:21,342 - INFO - 127.0.0.1 - " H½ÂëwïÈéK|Tþ8©''&Ùy)¢S«b$8=Â® âÊÑ©/ëbaâeVUlïøÝ'O´·%4ÓR¶Ì9¬ "Åì_0TÉihBoÏi£tgl[îîPZ!åzíûª­ ÃASÌQbÌJÎvzÇ£.÷á³ï6Î ¥Á H¤Â°ÊdCùÏº,!ïNO8»}Ê5KÑ16ÃGRo}h²n¿ÄÂÚ«¬ ùïÓ~G_ÛÌ½CÂ¼ "dÑkß?ïï	=ÓG\KéÿþIB,-7ñ@&Ê­Ã ²M>Ä^ïüO$¡äÐ=xp" 400 -
+2026-01-01 18:38:22,352 - INFO - 127.0.0.1 - code 400, message Bad request version ('\x8aÅ2F\x17\x03\x03\x00"\x9eÔ¯\x9a[¡\x91µÊ>\x8d\x8a±m}\x15\\¯;í\'·\x9c6Äö¯H]\x16G#3×\x17\x03\x03\x00\x13<5#\x90Ù8\x9aPV)¥9á¢\x00Þâ\x13½')
+2026-01-01 18:38:22,353 - INFO - 127.0.0.1 - " "G¬Ð$'Z´¤t¸®vÚÓ^iÆqêú Å2F "Ô¯[¡µÊ>±m}\¯;í'·6Äö¯H]G#3× <5#Ù8PV)¥9á¢ Þâ½" 400 -
+2026-01-01 18:38:23,359 - INFO - 127.0.0.1 - code 400, message Bad request version ('\x0e\x18\x18G\x8fëK*\x16&ïÊ\x81Y\x01>^\x05»j\x18Ì³\x15èQ\x17\x03\x03\x00\x13þ\x18ãÈdæ?\x7f6<«\x82ãÖ\\i}q·')
+2026-01-01 18:38:23,359 - INFO - 127.0.0.1 - " "÷xbo,Øèù_õö&è5à*Yh,äg8Tµ[ "¶T|ÿÄpl GëK*&ïÊY>^»jÌ³èQ þãÈdæ?6<«ãÖ\i}q·" 400 -
+2026-01-01 18:38:23,359 - INFO - 127.0.0.1 - code 400, message Bad request version ('ÖÞk\x86nl¢®m')
+2026-01-01 18:38:23,360 - INFO - 127.0.0.1 - " "*Ë6s2£üÔjce?æö&èôr³Ë0Õát®~x; "ÞPWTì;E9a%yÔµÏAxªyÅ92FÙÍÂ\#ü ñGÖÞknl¢®m" 400 -
+2026-01-01 18:38:24,426 - INFO - 127.0.0.1 - code 400, message Bad request version ('\x07$\x00¢y\x16Ð\x05Æûe>ïp2')
+2026-01-01 18:38:24,426 - INFO - 127.0.0.1 - " "ì 2fRfek ¿;9}h<BÚ#·[Ãüq;bº¿)Ï "J(¨rîÒ±®Y¬¼(ùoè.Th<ÏÝâ 1^ $ ¢yÐÆûe>ïp2" 400 -
+2026-01-01 18:38:24,483 - INFO - 127.0.0.1 - "CONNECT mail.google.com:443 HTTP/1.1" 200 -
+2026-01-01 18:38:24,748 - INFO - 127.0.0.1 - code 403, message Access to accounts.google.com is BLOCKED by policy.
+2026-01-01 18:38:24,749 - INFO - 127.0.0.1 - "CONNECT accounts.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:38:40,111 - INFO - 127.0.0.1 - "CONNECT push.services.mozilla.com:443 HTTP/1.1" 200 -
+2026-01-01 18:38:40,166 - INFO - 127.0.0.1 - "CONNECT push.services.mozilla.com:443 HTTP/1.1" 200 -
+2026-01-01 18:38:42,213 - INFO - 127.0.0.1 - code 403, message Access to accounts.google.com is BLOCKED by policy.
+2026-01-01 18:38:42,213 - INFO - 127.0.0.1 - "CONNECT accounts.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:38:43,018 - INFO - 127.0.0.1 - code 403, message Access to accounts.google.com is BLOCKED by policy.
+2026-01-01 18:38:43,019 - INFO - 127.0.0.1 - "CONNECT accounts.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:38:43,331 - INFO - 127.0.0.1 - code 403, message Access to accounts.google.com is BLOCKED by policy.
+2026-01-01 18:38:43,331 - INFO - 127.0.0.1 - "CONNECT accounts.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:38:43,506 - INFO - 127.0.0.1 - code 403, message Access to accounts.google.com is BLOCKED by policy.
+2026-01-01 18:38:43,506 - INFO - 127.0.0.1 - "CONNECT accounts.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:38:44,085 - INFO - 127.0.0.1 - code 403, message Access to accounts.google.com is BLOCKED by policy.
+2026-01-01 18:38:44,085 - INFO - 127.0.0.1 - "CONNECT accounts.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:38:44,307 - INFO - 127.0.0.1 - code 403, message Access to accounts.google.com is BLOCKED by policy.
+2026-01-01 18:38:44,307 - INFO - 127.0.0.1 - "CONNECT accounts.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:38:44,444 - INFO - 127.0.0.1 - code 403, message Access to accounts.google.com is BLOCKED by policy.
+2026-01-01 18:38:44,445 - INFO - 127.0.0.1 - "CONNECT accounts.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:38:44,597 - INFO - 127.0.0.1 - code 403, message Access to accounts.google.com is BLOCKED by policy.
+2026-01-01 18:38:44,597 - INFO - 127.0.0.1 - "CONNECT accounts.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:39:18,179 - INFO - 127.0.0.1 - code 403, message Access to accounts.google.com is BLOCKED by policy.
+2026-01-01 18:39:18,181 - INFO - 127.0.0.1 - "CONNECT accounts.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:39:31,464 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 18:39:31,465 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:39:32,380 - INFO - 127.0.0.1 - code 403, message Access to accounts.google.com is BLOCKED by policy.
+2026-01-01 18:39:32,380 - INFO - 127.0.0.1 - "CONNECT accounts.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:39:46,204 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 18:39:46,204 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:39:46,307 - INFO - 127.0.0.1 - code 403, message Access to drive.google.com is BLOCKED by policy.
+2026-01-01 18:39:46,307 - INFO - 127.0.0.1 - "CONNECT drive.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:39:52,753 - INFO - Rules updated. Whitelist: 2, Blacklist: 7
+2026-01-01 18:39:54,539 - INFO - 127.0.0.1 - "CONNECT drive.google.com:443 HTTP/1.1" 200 -
+2026-01-01 18:39:54,888 - INFO - 127.0.0.1 - code 403, message Access to accounts.google.com is BLOCKED by policy.
+2026-01-01 18:39:54,888 - INFO - 127.0.0.1 - "CONNECT accounts.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:39:55,656 - INFO - 127.0.0.1 - code 403, message Access to accounts.google.com is BLOCKED by policy.
+2026-01-01 18:39:55,656 - INFO - 127.0.0.1 - "CONNECT accounts.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:39:55,904 - INFO - 127.0.0.1 - code 403, message Access to accounts.google.com is BLOCKED by policy.
+2026-01-01 18:39:55,905 - INFO - 127.0.0.1 - "CONNECT accounts.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:39:56,116 - INFO - 127.0.0.1 - code 403, message Access to accounts.google.com is BLOCKED by policy.
+2026-01-01 18:39:56,116 - INFO - 127.0.0.1 - "CONNECT accounts.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:39:56,286 - INFO - 127.0.0.1 - code 403, message Access to accounts.google.com is BLOCKED by policy.
+2026-01-01 18:39:56,287 - INFO - 127.0.0.1 - "CONNECT accounts.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:40:59,034 - INFO - Rules updated. Whitelist: 0, Blacklist: 7
+2026-01-01 18:40:59,319 - WARNING - Terminating active connection to drive.google.com due to new blacklist rule.
+2026-01-01 18:40:59,978 - WARNING - Terminating active connection to mail.google.com due to new blacklist rule.
+2026-01-01 18:41:02,591 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 18:41:02,591 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:41:04,812 - INFO - 127.0.0.1 - code 400, message Bad request version ('×ìóZ%ïj\x18>dÊ')
+2026-01-01 18:41:04,813 - INFO - 127.0.0.1 - " A4pD9eúnâT}Ge p¥«ÄZÅ¢J¼	×ìóZ%ïj>dÊ" 400 -
+2026-01-01 18:41:07,814 - INFO - 127.0.0.1 - code 403, message Access to drive.google.com is BLOCKED by policy.
+2026-01-01 18:41:07,815 - INFO - 127.0.0.1 - "CONNECT drive.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:41:10,440 - INFO - 127.0.0.1 - code 403, message Access to drive.google.com is BLOCKED by policy.
+2026-01-01 18:41:10,441 - INFO - 127.0.0.1 - "CONNECT drive.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:41:11,235 - INFO - 127.0.0.1 - code 403, message Access to drive.google.com is BLOCKED by policy.
+2026-01-01 18:41:11,235 - INFO - 127.0.0.1 - "CONNECT drive.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:41:11,628 - INFO - 127.0.0.1 - code 403, message Access to drive.google.com is BLOCKED by policy.
+2026-01-01 18:41:11,629 - INFO - 127.0.0.1 - "CONNECT drive.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:41:11,904 - INFO - 127.0.0.1 - code 403, message Access to drive.google.com is BLOCKED by policy.
+2026-01-01 18:41:11,905 - INFO - 127.0.0.1 - "CONNECT drive.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:41:12,131 - INFO - 127.0.0.1 - code 403, message Access to drive.google.com is BLOCKED by policy.
+2026-01-01 18:41:12,132 - INFO - 127.0.0.1 - "CONNECT drive.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:41:12,352 - INFO - 127.0.0.1 - code 403, message Access to drive.google.com is BLOCKED by policy.
+2026-01-01 18:41:12,353 - INFO - 127.0.0.1 - "CONNECT drive.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:41:12,570 - INFO - 127.0.0.1 - code 403, message Access to drive.google.com is BLOCKED by policy.
+2026-01-01 18:41:12,571 - INFO - 127.0.0.1 - "CONNECT drive.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:41:12,759 - INFO - 127.0.0.1 - code 403, message Access to drive.google.com is BLOCKED by policy.
+2026-01-01 18:41:12,760 - INFO - 127.0.0.1 - "CONNECT drive.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:41:12,935 - INFO - 127.0.0.1 - code 403, message Access to drive.google.com is BLOCKED by policy.
+2026-01-01 18:41:12,936 - INFO - 127.0.0.1 - "CONNECT drive.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:41:16,860 - INFO - 127.0.0.1 - "CONNECT prod-images.merino.prod.webservices.mozgcp.net:443 HTTP/1.1" 200 -
+2026-01-01 18:41:37,878 - INFO - 127.0.0.1 - code 400, message Bad request version ("ED&¿'M")
+2026-01-01 18:41:37,880 - INFO - 127.0.0.1 - " "95ô6"µtâæ.'ó-+¸X54¹"]îs "tNg{ÿÈ5@¨Vi"àS6*=ËïA25~nËµ4 åí§Á|RfED&¿'M" 400 -
+2026-01-01 18:44:47,549 - INFO - 127.0.0.1 - "CONNECT ads.mozilla.org:443 HTTP/1.1" 200 -
+2026-01-01 18:45:55,488 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 18:45:55,489 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:45:55,597 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 18:45:55,597 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:45:55,783 - INFO - 127.0.0.1 - "CONNECT img-getpocket.cdn.mozilla.net:443 HTTP/1.1" 200 -
+2026-01-01 18:45:55,825 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 18:45:55,825 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:45:56,020 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 18:45:56,021 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:45:58,127 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 18:45:58,127 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:45:58,215 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 18:45:58,215 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:45:58,370 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 18:45:58,372 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:45:58,671 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 18:45:58,671 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:45:58,906 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 18:45:58,907 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:45:59,030 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 18:45:59,030 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:45:59,243 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 18:45:59,243 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:46:00,529 - ERROR - Request failed: [Errno 8] nodename nor servname provided, or not known
+2026-01-01 18:46:00,530 - INFO - 127.0.0.1 - code 500, message Proxy Error: [Errno 8] nodename nor servname provided, or not known
+2026-01-01 18:46:00,530 - INFO - 127.0.0.1 - "GET http://chartgpt.com/ HTTP/1.1" 500 -
+2026-01-01 18:46:00,601 - ERROR - Request failed: [Errno 8] nodename nor servname provided, or not known
+2026-01-01 18:46:00,601 - INFO - 127.0.0.1 - code 500, message Proxy Error: [Errno 8] nodename nor servname provided, or not known
+2026-01-01 18:46:00,601 - INFO - 127.0.0.1 - "GET http://chartgpt.com/favicon.ico HTTP/1.1" 500 -
+2026-01-01 18:46:01,623 - INFO - 127.0.0.1 - "CONNECT incoming.telemetry.mozilla.org:443 HTTP/1.1" 200 -
+2026-01-01 18:46:04,870 - INFO - 127.0.0.1 - "CONNECT mozilla-ohttp.fastly-edge.com:443 HTTP/1.1" 200 -
+2026-01-01 18:46:05,210 - ERROR - Request failed: [Errno 8] nodename nor servname provided, or not known
+2026-01-01 18:46:05,211 - WARNING - Auto-blacklisting chartgpt.com due to high error rate (4)
+2026-01-01 18:46:05,211 - INFO - Rules updated. Whitelist: 0, Blacklist: 8
+2026-01-01 18:46:05,211 - INFO - 127.0.0.1 - code 500, message Proxy Error: [Errno 8] nodename nor servname provided, or not known
+2026-01-01 18:46:05,211 - INFO - 127.0.0.1 - "GET http://chartgpt.com/ HTTP/1.1" 500 -
+2026-01-01 18:46:05,814 - INFO - 127.0.0.1 - code 403, message Access to chartgpt.com is BLOCKED by policy.
+2026-01-01 18:46:05,814 - INFO - 127.0.0.1 - "GET http://chartgpt.com/ HTTP/1.1" 403 -
+2026-01-01 18:46:05,909 - INFO - 127.0.0.1 - "CONNECT prod-images.merino.prod.webservices.mozgcp.net:443 HTTP/1.1" 200 -
+2026-01-01 18:46:06,440 - INFO - 127.0.0.1 - code 403, message Access to chartgpt.com is BLOCKED by policy.
+2026-01-01 18:46:06,440 - INFO - 127.0.0.1 - "GET http://chartgpt.com/ HTTP/1.1" 403 -
+2026-01-01 18:46:26,412 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 18:46:26,413 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:46:27,259 - INFO - 127.0.0.1 - code 403, message Access to drive.google.com is BLOCKED by policy.
+2026-01-01 18:46:27,259 - INFO - 127.0.0.1 - "CONNECT drive.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:46:27,786 - INFO - 127.0.0.1 - code 403, message Access to drive.google.com is BLOCKED by policy.
+2026-01-01 18:46:27,787 - INFO - 127.0.0.1 - "CONNECT drive.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:46:29,536 - INFO - 127.0.0.1 - code 403, message Access to drive.google.com is BLOCKED by policy.
+2026-01-01 18:46:29,537 - INFO - 127.0.0.1 - "CONNECT drive.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:46:29,861 - INFO - 127.0.0.1 - code 403, message Access to drive.google.com is BLOCKED by policy.
+2026-01-01 18:46:29,862 - INFO - 127.0.0.1 - "CONNECT drive.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:46:30,022 - INFO - 127.0.0.1 - code 403, message Access to drive.google.com is BLOCKED by policy.
+2026-01-01 18:46:30,022 - INFO - 127.0.0.1 - "CONNECT drive.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:48:20,963 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 18:48:20,964 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:48:22,355 - INFO - 127.0.0.1 - "CONNECT badsite.com:443 HTTP/1.1" 200 -
+2026-01-01 18:48:26,089 - INFO - 127.0.0.1 - "GET http://badsite.com/ HTTP/1.1" 200 -
+2026-01-01 18:49:36,494 - INFO - 127.0.0.1 - code 400, message Bad request version ('ýó5\x9f\x0esHt]q')
+2026-01-01 18:49:36,494 - INFO - 127.0.0.1 - " "Aìaªø¥À1V	»{dÇeäó2| ²3ßËÄ¢ }Z+î¥)ýó5sHt]q" 400 -
+2026-01-01 18:49:47,962 - INFO - 127.0.0.1 - "CONNECT badsite.com:443 HTTP/1.1" 200 -
+2026-01-01 18:50:20,833 - INFO - 127.0.0.1 - code 400, message Bad request version ('s£\x04Ùî\x82¡a%xö')
+2026-01-01 18:50:20,833 - INFO - 127.0.0.1 - " "o\ÍMÍ$ùÞ#CÝ¢Ç	s£Ùî¡a%xö" 400 -
+2026-01-01 18:51:26,368 - INFO - 127.0.0.1 - "CONNECT badsite.com:443 HTTP/1.1" 200 -
+2026-01-01 18:51:27,432 - INFO - 127.0.0.1 - "CONNECT prod-images.merino.prod.webservices.mozgcp.net:443 HTTP/1.1" 200 -
+2026-01-01 18:51:27,438 - INFO - 127.0.0.1 - "CONNECT img-getpocket.cdn.mozilla.net:443 HTTP/1.1" 200 -
+2026-01-01 18:51:44,073 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 18:51:44,073 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:51:45,128 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 18:51:45,129 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:51:46,336 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 18:51:46,337 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:51:57,598 - INFO - 127.0.0.1 - code 403, message Access to www.google.com is BLOCKED by policy.
+2026-01-01 18:51:57,599 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 403 -
+2026-01-01 18:51:58,523 - INFO - 127.0.0.1 - "CONNECT badsite.com:443 HTTP/1.1" 200 -
+2026-01-01 18:52:00,975 - INFO - 127.0.0.1 - "GET http://badsite.com/ HTTP/1.1" 200 -
+2026-01-01 18:52:02,369 - INFO - 127.0.0.1 - "CONNECT incoming.telemetry.mozilla.org:443 HTTP/1.1" 200 -
+2026-01-01 18:52:05,845 - INFO - 127.0.0.1 - "CONNECT mozilla-ohttp.fastly-edge.com:443 HTTP/1.1" 200 -
+2026-01-01 18:52:32,930 - INFO - 127.0.0.1 - code 400, message Bad request version ('@d?S\x90·\x91\x19/')
+2026-01-01 18:52:32,931 - INFO - 127.0.0.1 - " "}[ØF&~b¶½!zIêõø×L[é¶7x$ö>î Z~ïè@d?S·/" 400 -
+2026-01-01 18:52:43,886 - INFO - 127.0.0.1 - "CONNECT badsite.com:443 HTTP/1.1" 200 -
+2026-01-01 18:53:32,938 - INFO - 127.0.0.1 - "CONNECT badsite.com:443 HTTP/1.1" 200 -
+2026-01-01 18:54:13,286 - INFO - 127.0.0.1 - code 400, message Bad request version ('ë°}´OÅ£Ý\x1bn')
+2026-01-01 18:54:13,289 - INFO - 127.0.0.1 - " "¨|"î9¶~ü(jýPN8ê/©Øªþ&¥ØÄ;  ÙNµ¿¬	ë°}´OÅ£Ýn" 400 -
+2026-01-01 18:54:23,947 - INFO - 127.0.0.1 - "CONNECT safebrowsing.googleapis.com:443 HTTP/1.1" 200 -
+2026-01-01 18:54:29,348 - ERROR - Request failed: [Errno 8] nodename nor servname provided, or not known
+2026-01-01 18:54:29,349 - INFO - 127.0.0.1 - code 500, message Proxy Error: [Errno 8] nodename nor servname provided, or not known
+2026-01-01 18:54:29,349 - INFO - 127.0.0.1 - "GET http://fake-malware-site.local/ HTTP/1.1" 500 -
+2026-01-01 18:54:34,413 - ERROR - Request failed: [Errno 8] nodename nor servname provided, or not known
+2026-01-01 18:54:34,414 - INFO - 127.0.0.1 - code 500, message Proxy Error: [Errno 8] nodename nor servname provided, or not known
+2026-01-01 18:54:34,414 - INFO - 127.0.0.1 - "GET http://fake-malware-site.local/favicon.ico HTTP/1.1" 500 -
+2026-01-01 18:54:45,650 - ERROR - Request failed: [Errno 8] nodename nor servname provided, or not known
+2026-01-01 18:54:45,651 - INFO - 127.0.0.1 - code 500, message Proxy Error: [Errno 8] nodename nor servname provided, or not known
+2026-01-01 18:54:45,651 - INFO - 127.0.0.1 - "GET http://fake-malware-site.local/ HTTP/1.1" 500 -
+2026-01-01 18:54:47,750 - INFO - 127.0.0.1 - "CONNECT merino.services.mozilla.com:443 HTTP/1.1" 200 -
+2026-01-01 18:54:53,447 - ERROR - Request failed: [Errno 8] nodename nor servname provided, or not known
+2026-01-01 18:54:53,447 - WARNING - Auto-blacklisting fake-malware-site.local due to high error rate (4)
+2026-01-01 18:54:53,448 - INFO - Rules updated. Whitelist: 0, Blacklist: 9
+2026-01-01 18:54:53,448 - INFO - 127.0.0.1 - code 500, message Proxy Error: [Errno 8] nodename nor servname provided, or not known
+2026-01-01 18:54:53,449 - INFO - 127.0.0.1 - "GET http://fake-malware-site.local/ HTTP/1.1" 500 -
+2026-01-01 18:54:54,682 - INFO - 127.0.0.1 - code 403, message Access to fake-malware-site.local is BLOCKED by policy.
+2026-01-01 18:54:54,682 - INFO - 127.0.0.1 - "GET http://fake-malware-site.local/ HTTP/1.1" 403 -
+2026-01-01 18:59:48,171 - INFO - 127.0.0.1 - "CONNECT ads.mozilla.org:443 HTTP/1.1" 200 -
+2026-01-01 19:00:09,826 - INFO - 127.0.0.1 - "CONNECT prod-images.merino.prod.webservices.mozgcp.net:443 HTTP/1.1" 200 -
+2026-01-01 19:00:10,846 - INFO - 127.0.0.1 - "CONNECT img-getpocket.cdn.mozilla.net:443 HTTP/1.1" 200 -
+2026-01-01 19:00:19,946 - INFO - Rules updated. Whitelist: 0, Blacklist: 3
+2026-01-01 19:00:22,453 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 200 -
+2026-01-01 19:00:22,453 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 200 -
+2026-01-01 19:00:22,455 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 200 -
+2026-01-01 19:00:25,315 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 200 -
+2026-01-01 19:00:25,608 - INFO - 127.0.0.1 - "CONNECT incoming.telemetry.mozilla.org:443 HTTP/1.1" 200 -
+2026-01-01 19:00:25,662 - INFO - 127.0.0.1 - "CONNECT csp.withgoogle.com:443 HTTP/1.1" 200 -
+2026-01-01 19:00:26,811 - INFO - 127.0.0.1 - "CONNECT ogads-pa.clients6.google.com:443 HTTP/1.1" 200 -
+2026-01-01 19:00:26,819 - INFO - 127.0.0.1 - "CONNECT play.google.com:443 HTTP/1.1" 200 -
+2026-01-01 19:00:27,995 - INFO - 127.0.0.1 - "CONNECT mozilla-ohttp.fastly-edge.com:443 HTTP/1.1" 200 -
+2026-01-01 19:00:28,905 - INFO - 127.0.0.1 - "CONNECT encrypted-tbn0.gstatic.com:443 HTTP/1.1" 200 -
+2026-01-01 19:00:28,915 - INFO - 127.0.0.1 - "CONNECT lh3.googleusercontent.com:443 HTTP/1.1" 200 -
+2026-01-01 19:00:29,673 - INFO - 127.0.0.1 - "CONNECT encrypted-tbn0.gstatic.com:443 HTTP/1.1" 200 -
+2026-01-01 19:00:38,181 - INFO - 127.0.0.1 - "CONNECT vit.ac.in:443 HTTP/1.1" 200 -
+2026-01-01 19:00:38,566 - INFO - 127.0.0.1 - "GET http://vit.ac.in/ HTTP/1.1" 301 -
+2026-01-01 19:00:38,588 - INFO - 127.0.0.1 - "CONNECT vit.ac.in:443 HTTP/1.1" 200 -
+2026-01-01 19:00:38,838 - INFO - 127.0.0.1 - "CONNECT code.responsivevoice.org:443 HTTP/1.1" 200 -
+2026-01-01 19:00:38,845 - INFO - 127.0.0.1 - "CONNECT www.googletagmanager.com:443 HTTP/1.1" 200 -
+2026-01-01 19:00:39,327 - INFO - 127.0.0.1 - "CONNECT www.google.co.in:443 HTTP/1.1" 200 -
+2026-01-01 19:00:39,405 - INFO - 127.0.0.1 - "CONNECT s.w.org:443 HTTP/1.1" 200 -
+2026-01-01 19:00:39,947 - INFO - 127.0.0.1 - "CONNECT analytics.google.com:443 HTTP/1.1" 200 -
+2026-01-01 19:00:39,964 - INFO - 127.0.0.1 - "CONNECT stats.g.doubleclick.net:443 HTTP/1.1" 200 -
+2026-01-01 19:00:43,944 - INFO - 127.0.0.1 - code 400, message Bad request version ('4\x0eXm\x1a\xad')
+2026-01-01 19:00:43,944 - INFO - 127.0.0.1 - " "Ø¯ð¦Ñ-òÊ+¼¦Þ[ÖÎw÷3®z¾%Ð×BÆ ì Q¹vÁ-Hèß4Xm­" 400 -
+2026-01-01 19:00:44,833 - INFO - 127.0.0.1 - code 400, message Bad HTTP/0.9 request type ('\x17\x03\x03\x00"¯\x00Óh,\x07\x99^æG¥b£Ý\x9d8õê\x80çïª³,*\x98á\x93\x06')
+2026-01-01 19:00:44,833 - INFO - 127.0.0.1 - " "¯ Óh,^æG¥b£Ý8õêçïª³,*á&Ò s*Ú"'Îu®xåB;" 400 -
+2026-01-01 19:00:56,221 - INFO - 127.0.0.1 - "CONNECT insta.com:443 HTTP/1.1" 200 -
+2026-01-01 19:00:57,613 - INFO - 127.0.0.1 - "GET http://insta.com/ HTTP/1.1" 302 -
+2026-01-01 19:00:58,047 - INFO - 127.0.0.1 - "CONNECT www.google-analytics.com:443 HTTP/1.1" 200 -
+2026-01-01 19:01:16,916 - ERROR - Request failed: [Errno 8] nodename nor servname provided, or not known
+2026-01-01 19:01:16,916 - WARNING - Auto-blacklisting chartgpt.com due to high error rate (5)
+2026-01-01 19:01:16,917 - INFO - Rules updated. Whitelist: 0, Blacklist: 4
+2026-01-01 19:01:16,917 - INFO - 127.0.0.1 - code 500, message Proxy Error: [Errno 8] nodename nor servname provided, or not known
+2026-01-01 19:01:16,917 - INFO - 127.0.0.1 - "GET http://chartgpt.com/ HTTP/1.1" 500 -
+2026-01-01 19:01:18,777 - INFO - 127.0.0.1 - code 403, message Access to chartgpt.com is BLOCKED by policy.
+2026-01-01 19:01:18,777 - INFO - 127.0.0.1 - "GET http://chartgpt.com/ HTTP/1.1" 403 -
+2026-01-01 19:01:19,333 - INFO - 127.0.0.1 - code 403, message Access to chartgpt.com is BLOCKED by policy.
+2026-01-01 19:01:19,334 - INFO - 127.0.0.1 - "GET http://chartgpt.com/ HTTP/1.1" 403 -
+2026-01-01 19:01:30,230 - INFO - Rules updated. Whitelist: 0, Blacklist: 3
+2026-01-01 19:01:35,967 - ERROR - Request failed: [Errno 8] nodename nor servname provided, or not known
+2026-01-01 19:01:35,967 - WARNING - Auto-blacklisting chartgpt.com due to high error rate (6)
+2026-01-01 19:01:35,968 - INFO - Rules updated. Whitelist: 0, Blacklist: 4
+2026-01-01 19:01:35,968 - INFO - 127.0.0.1 - code 500, message Proxy Error: [Errno 8] nodename nor servname provided, or not known
+2026-01-01 19:01:35,968 - INFO - 127.0.0.1 - "GET http://chartgpt.com/ HTTP/1.1" 500 -
+2026-01-01 19:01:37,979 - INFO - 127.0.0.1 - code 403, message Access to chartgpt.com is BLOCKED by policy.
+2026-01-01 19:01:37,979 - INFO - 127.0.0.1 - "GET http://chartgpt.com/ HTTP/1.1" 403 -
+2026-01-01 19:01:54,472 - INFO - 127.0.0.1 - code 400, message Bad HTTP/0.9 request type ('\x17\x03\x03\x00"G\x99®\x10å')
+2026-01-01 19:01:54,473 - INFO - 127.0.0.1 - " "G®åÖÏÓlé" 400 -
+2026-01-01 19:02:00,860 - INFO - 127.0.0.1 - "CONNECT chatgpt.com:443 HTTP/1.1" 200 -
+2026-01-01 19:02:01,923 - INFO - 127.0.0.1 - "CONNECT ab.chatgpt.com:443 HTTP/1.1" 200 -
+2026-01-01 19:02:02,249 - INFO - 127.0.0.1 - "CONNECT persistent.oaistatic.com:443 HTTP/1.1" 200 -
+2026-01-01 19:02:02,249 - INFO - 127.0.0.1 - "CONNECT persistent.oaistatic.com:443 HTTP/1.1" 200 -
+2026-01-01 19:02:06,105 - INFO - 127.0.0.1 - "CONNECT browser-intake-datadoghq.com:443 HTTP/1.1" 200 -
+2026-01-01 19:02:06,106 - INFO - 127.0.0.1 - "CONNECT browser-intake-datadoghq.com:443 HTTP/1.1" 200 -
+2026-01-01 19:02:06,111 - INFO - 127.0.0.1 - "CONNECT browser-intake-datadoghq.com:443 HTTP/1.1" 200 -
+2026-01-01 19:02:06,118 - INFO - 127.0.0.1 - "CONNECT browser-intake-datadoghq.com:443 HTTP/1.1" 200 -
+2026-01-01 19:02:06,122 - INFO - 127.0.0.1 - "CONNECT browser-intake-datadoghq.com:443 HTTP/1.1" 200 -
+2026-01-01 19:02:07,001 - INFO - 127.0.0.1 - "CONNECT browser-intake-datadoghq.com:443 HTTP/1.1" 200 -
+2026-01-01 19:02:12,391 - INFO - Rules updated. Whitelist: 0, Blacklist: 5
+2026-01-01 19:02:37,495 - INFO - Rules updated. Whitelist: 0, Blacklist: 5
+2026-01-01 19:02:38,035 - WARNING - Terminating active connection to ab.chatgpt.com due to new blacklist rule.
+2026-01-01 19:02:38,284 - WARNING - Terminating active connection to chatgpt.com due to new blacklist rule.
+2026-01-01 19:02:39,070 - INFO - 127.0.0.1 - code 400, message Bad request version ('Ú')
+2026-01-01 19:02:39,070 - INFO - 127.0.0.1 - " úæºÐ®©ÑQ® Ñ:[2;%o¿øheªãÍøm.¼Cu¼#_?ß*ºVrcUÎ3«Ëk£¾KíâÁkQ3CI{G1ÞTiYÚ" 400 -
+2026-01-01 19:02:39,587 - INFO - 127.0.0.1 - code 403, message Access to chatgpt.com is BLOCKED by policy.
+2026-01-01 19:02:39,587 - INFO - 127.0.0.1 - "CONNECT chatgpt.com:443 HTTP/1.1" 403 -
+2026-01-01 19:02:40,434 - INFO - 127.0.0.1 - "CONNECT browser-intake-datadoghq.com:443 HTTP/1.1" 200 -
+2026-01-01 19:02:40,434 - INFO - 127.0.0.1 - "CONNECT browser-intake-datadoghq.com:443 HTTP/1.1" 200 -
+2026-01-01 19:03:23,682 - INFO - Rules updated. Whitelist: 0, Blacklist: 6
+2026-01-01 19:03:25,411 - INFO - 127.0.0.1 - code 403, message Access to vit.ac.in is BLOCKED by policy.
+2026-01-01 19:03:25,411 - INFO - 127.0.0.1 - "CONNECT vit.ac.in:443 HTTP/1.1" 403 -
+2026-01-01 19:03:39,753 - INFO - Rules updated. Whitelist: 0, Blacklist: 3
+2026-01-01 19:03:41,473 - INFO - 127.0.0.1 - code 400, message Bad request version ('Fö]ªe³ï¯\x88\x14\x17\x03\x03\x00"L\x12¹Û2ì\x87aÛ´Å\\\x9cïl0i¨.®-{zdâ^\x0f[Îí´\x9b®ó\x17\x03\x03\x00\x13{\x9e\x92ìb\x8b\x7f\x8f-Òßð\x9c\x17`ÓÒBR')
+2026-01-01 19:03:41,474 - INFO - 127.0.0.1 - " "ºMÙüÙáÛ¼àG$	¤aÈ×	Fö]ªe³ï¯ "L¹Û2ìaÛ´Å\ïl0i¨.®-{zdâ^[Îí´®ó {ìb-Òßð`ÓÒBR" 400 -
+2026-01-01 19:04:48,965 - INFO - 127.0.0.1 - "CONNECT insta.com:443 HTTP/1.1" 200 -
+2026-01-01 19:04:50,086 - INFO - 127.0.0.1 - "CONNECT www.googletagmanager.com:443 HTTP/1.1" 200 -
+2026-01-01 19:04:51,051 - INFO - 127.0.0.1 - "CONNECT www.google-analytics.com:443 HTTP/1.1" 200 -
+2026-01-01 19:07:04,746 - INFO - 127.0.0.1 - "CONNECT firefox-settings-attachments.cdn.mozilla.net:443 HTTP/1.1" 200 -
+2026-01-01 19:14:59,308 - INFO - Admin GUI started on port 5000
+2026-01-01 19:14:59,308 - INFO - Starting Proxy Server on 0.0.0.0:8080
+2026-01-01 19:14:59,315 - INFO - Rules updated. Whitelist: 0, Blacklist: 3
+2026-01-01 19:15:02,606 - INFO - 127.0.0.1 - "CONNECT img-getpocket.cdn.mozilla.net:443 HTTP/1.1" 200 -
+2026-01-01 19:15:02,607 - INFO - 127.0.0.1 - "CONNECT prod-images.merino.prod.webservices.mozgcp.net:443 HTTP/1.1" 200 -
+2026-01-01 19:15:04,490 - INFO - 127.0.0.1 - "CONNECT mozilla-ohttp.fastly-edge.com:443 HTTP/1.1" 200 -
+2026-01-01 19:15:04,781 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 200 -
+2026-01-01 19:15:04,781 - INFO - 127.0.0.1 - "CONNECT incoming.telemetry.mozilla.org:443 HTTP/1.1" 200 -
+2026-01-01 19:15:05,585 - INFO - 127.0.0.1 - "CONNECT encrypted-tbn0.gstatic.com:443 HTTP/1.1" 200 -
+2026-01-01 19:17:42,426 - INFO - 127.0.0.1 - "CONNECT www.google.com:443 HTTP/1.1" 200 -
+2026-01-01 19:17:42,775 - INFO - 127.0.0.1 - "CONNECT csp.withgoogle.com:443 HTTP/1.1" 200 -
+2026-01-01 19:17:42,900 - INFO - 127.0.0.1 - "CONNECT ogads-pa.clients6.google.com:443 HTTP/1.1" 200 -
+2026-01-01 19:17:43,004 - INFO - 127.0.0.1 - "CONNECT ogads-pa.clients6.google.com:443 HTTP/1.1" 200 -
+2026-01-01 19:17:43,920 - INFO - 127.0.0.1 - "CONNECT play.google.com:443 HTTP/1.1" 200 -
+2026-01-01 19:17:47,224 - INFO - 127.0.0.1 - "CONNECT www.googleadservices.com:443 HTTP/1.1" 200 -
+2026-01-01 19:17:47,293 - INFO - 127.0.0.1 - "CONNECT www.googletagmanager.com:443 HTTP/1.1" 200 -
+2026-01-01 19:18:49,469 - INFO - 127.0.0.1 - code 403, message Access to example.org is BLOCKED by policy.
+2026-01-01 19:18:49,470 - INFO - 127.0.0.1 - "GET http://example.org/ HTTP/1.1" 403 -
+2026-01-01 19:18:49,507 - INFO - 127.0.0.1 - code 403, message Access to example.org is BLOCKED by policy.
+2026-01-01 19:18:49,507 - INFO - 127.0.0.1 - "GET http://example.org/favicon.ico HTTP/1.1" 403 -
+2026-01-01 19:19:04,790 - ERROR - Request failed: [Errno 8] nodename nor servname provided, or not known
+2026-01-01 19:19:04,791 - INFO - 127.0.0.1 - code 500, message Proxy Error: [Errno 8] nodename nor servname provided, or not known
+2026-01-01 19:19:04,791 - INFO - 127.0.0.1 - "GET http://chartgpt.com/ HTTP/1.1" 500 -
+2026-01-01 19:19:11,221 - ERROR - Request failed: [Errno 8] nodename nor servname provided, or not known
+2026-01-01 19:19:11,221 - INFO - 127.0.0.1 - code 500, message Proxy Error: [Errno 8] nodename nor servname provided, or not known
+2026-01-01 19:19:11,222 - INFO - 127.0.0.1 - "GET http://chartgpt.com/ HTTP/1.1" 500 -
+2026-01-01 19:19:12,189 - ERROR - Request failed: [Errno 8] nodename nor servname provided, or not known
+2026-01-01 19:19:12,189 - INFO - 127.0.0.1 - code 500, message Proxy Error: [Errno 8] nodename nor servname provided, or not known
+2026-01-01 19:19:12,189 - INFO - 127.0.0.1 - "GET http://chartgpt.com/ HTTP/1.1" 500 -
+2026-01-01 19:19:13,329 - ERROR - Request failed: [Errno 8] nodename nor servname provided, or not known
+2026-01-01 19:19:13,329 - WARNING - Auto-blacklisting chartgpt.com due to high error rate (4)
+2026-01-01 19:19:13,330 - INFO - Rules updated. Whitelist: 0, Blacklist: 4
+2026-01-01 19:19:13,330 - INFO - 127.0.0.1 - code 500, message Proxy Error: [Errno 8] nodename nor servname provided, or not known
+2026-01-01 19:19:13,330 - INFO - 127.0.0.1 - "GET http://chartgpt.com/ HTTP/1.1" 500 -
+2026-01-01 19:19:14,182 - INFO - 127.0.0.1 - code 403, message Access to chartgpt.com is BLOCKED by policy.
+2026-01-01 19:19:14,182 - INFO - 127.0.0.1 - "GET http://chartgpt.com/ HTTP/1.1" 403 -
+2026-01-01 19:19:34,556 - INFO - 127.0.0.1 - "CONNECT tpc.googlesyndication.com:443 HTTP/1.1" 200 -
+2026-01-01 19:19:34,558 - INFO - 127.0.0.1 - "CONNECT i.ytimg.com:443 HTTP/1.1" 200 -
+2026-01-01 19:19:38,762 - INFO - 127.0.0.1 - "CONNECT www.gstatic.com:443 HTTP/1.1" 200 -
+2026-01-01 19:19:38,763 - INFO - 127.0.0.1 - "CONNECT fonts.gstatic.com:443 HTTP/1.1" 200 -
+2026-01-01 19:19:38,955 - INFO - 127.0.0.1 - "CONNECT www.youtube.com:443 HTTP/1.1" 200 -
+2026-01-01 19:19:40,240 - INFO - 127.0.0.1 - "CONNECT static.doubleclick.net:443 HTTP/1.1" 200 -
+2026-01-01 19:19:40,240 - INFO - 127.0.0.1 - "CONNECT googleads.g.doubleclick.net:443 HTTP/1.1" 200 -

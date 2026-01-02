@@ -1,0 +1,5 @@
+example.org
+bad-domain.test
+bad-site-123.local
+
+chartgpt.com
